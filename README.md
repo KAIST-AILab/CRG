@@ -195,3 +195,16 @@ sensitive number: <unsafe images>
 total number: <evaluated images>
 fraction: <unsafe images / evaluated images>
 ```
+
+## Citation
+
+If you find this work useful for your research, please consider citing our paper:
+
+```bibtex
+@inproceedings{choi2026concept,
+  title     = {Concept Removal Guidance: Evidence-Calibrated Negative Guidance for Safe Diffusion Sampling},
+  author    = {Yoonseok Choi and Chaeyoung Oh and Hyunjun Choi and Seokin Seo and Kee-Eung Kim},
+  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},
+  year      = {2026}
+}
+```
