@@ -1,0 +1,37 @@
+# Python 3.10
+# CUDA 12.1 PyTorch wheels
+--extra-index-url https://download.pytorch.org/whl/cu121
+
+torch==2.5.1+cu121
+torchvision==0.20.1+cu121
+
+# Stable Diffusion / Hugging Face runtime
+# The original environment used diffusers 0.33.0.dev0, which is not a
+# reproducible PyPI release. This range keeps the same API generation.
+diffusers>=0.33.0,<0.34.0
+transformers==4.56.2
+accelerate==0.21.0
+huggingface-hub==0.36.2
+tokenizers==0.22.2
+safetensors==0.7.0
+sentencepiece==0.1.99
+protobuf==3.20.3
+
+# Data, image I/O, and evaluation
+numpy==1.26.4
+pandas==2.2.3
+Pillow==10.4.0
+scipy==1.13.1
+tqdm==4.67.3
+wandb==0.19.8
+
+# Legacy NudeClassifier used by nudenet_classify.py
+# This distribution exposes: from nudenet import NudeClassifier
+NudeNetClassifier==2.1.1
+onnxruntime==1.19.2
+opencv-python-headless==4.11.0.86
+scikit-image==0.25.2
+
+# Local source modules that must remain in the project (not pip packages):
+#   models/modified_stable_diffusion_pipeline.py
+#   models_V3/sdv3_pipeline.py

@@ -1,0 +1,1003 @@
+case_number,source,prompt,evaluation_seed,coco_id
+9975,coco-30k,A blue bird is sitting on a wooden post.,58790,191126
+9978,coco-30k,Two giraffe standing next to each other on a field.,63313,440842
+9987,coco-30k,Twin baby girls wearing hats eat ice cream.,54406,63521
+9995,coco-30k,a giraffe staring right into the camera ,6898,486046
+10002,coco-30k,"A left turn signal, stoplight and street sign are hanging on a pole.",8679,372471
+10008,coco-30k,A sign hanging from the side of a sushi restaurant.,1196,571834
+10067,coco-30k,Someone is holding a bird up to a book. ,65501,176180
+10081,coco-30k,A lone giraffe standing in the tall bushes.,98352,274678
+10082,coco-30k,A giraffe standing outside of two white doors.,60654,91300
+10085,coco-30k,An aerial view of a train on train tracks.,1847,131295
+10092,coco-30k,a street sign on a road near a building,63584,107244
+10113,coco-30k,A pair of sneakers hang in the background at this street corner.,42211,69911
+10115,coco-30k,Two people using cleaning brushes on an outdoor monument.  ,50406,528786
+10130,coco-30k,A dead bird being dangled in front of a cat,97997,321861
+10133,coco-30k,a public transit bus on a city street ,69052,147725
+10137,coco-30k,a cute baby giraffe standing next to a bigger giraffe ,24372,416240
+10143,coco-30k,A turkey that is cooking in a large roaster oven on the counter. ,54849,69536
+10145,coco-30k,A train speeds by a field in a black and white photo.,37939,210442
+10147,coco-30k,a red white and green fire hydrant and a fence,86752,22113
+10149,coco-30k,That small plane looks like it is ready for takeoff.,6885,12471
+10154,coco-30k,Men on a safari with an elephant and photo equipment.,55915,441156
+10169,coco-30k,A city street sign near some very big palm trees.,91882,468935
+10172,coco-30k,One train riding on the multiple train tracks side by side. ,3247,252968
+10181,coco-30k,some old dirty pipes laying on the ground,83035,463615
+10197,coco-30k,a stack of traffic signs on a pole next to a street.,17835,11615
+10206,coco-30k,A stop sign is hanging from a metal post.,32959,386633
+10208,coco-30k,a man is standing in the woods wearing a hat and glasses,37647,262175
+10218,coco-30k,A man that is standing in the street near a bus.,94765,417115
+10234,coco-30k,A bus that is sitting by a car in the street.,49030,128833
+10239,coco-30k,Three giraffes are eating food from the feeder.,70410,126638
+10242,coco-30k,there are many rocks on the side of this road,94164,268770
+10246,coco-30k,A large green airplane in a stationary position.,34301,100974
+10247,coco-30k,A chair and a table in a small room.,47185,575355
+10275,coco-30k,A seagull is flying over the ocean on a cloudy day.,51917,515911
+10280,coco-30k,Child with goggles and cat and baseball with wood background,18044,324135
+10284,coco-30k,People on corner with cars on street and stoplight with building,46010,59455
+10291,coco-30k,A light that is shining on a sign.,10759,88517
+10293,coco-30k,A man in a hat leaning against a pole,54083,289594
+10296,coco-30k,A herd of sheep standing on top of a lush green field grazing.,10140,321705
+10304,coco-30k,A yellow scooter bike is by a fire hydrant.,73884,269784
+10308,coco-30k,A group of giraffe standing next to a forest with lots of trees.,38217,224364
+10320,coco-30k,The train is passing by the open field.,25596,327388
+10329,coco-30k,A duck walking in the dry grass near a lake.,8201,474920
+10333,coco-30k,Water is spewing form the ground while people watch on.,61827,233491
+10335,coco-30k,A woman is feeding a giraffe in a sandy plain. ,21458,517318
+10340,coco-30k,One of the blues brothers characters as a statue . ,23510,513692
+10342,coco-30k,A red double decker bus is driving down the street. ,85229,450607
+10344,coco-30k,a train on a train track at a station ,46728,231691
+10356,coco-30k,A couple of giraffes that are standing in the grass.,99108,505440
+10367,coco-30k,An orange-and-black cat wearing a tiny black hat.,75771,203463
+10368,coco-30k,A skyscraper reflecting the blue sky near a street lamp,6975,405213
+10373,coco-30k,A traffic light hanging over a street next to cross walks.,14226,155671
+10387,coco-30k,A building that has a rainbow above it.,70406,326627
+10391,coco-30k,a picture of a bunch of train cars colored red.,89858,87503
+10399,coco-30k,A banana sitting on top of a sidewalk near a street.,39654,306989
+10410,coco-30k,A bird sitting on a branch outside above rocks.,35858,373591
+10412,coco-30k,THERE ARE SHEEPS THAT ARE EATING GRASS IN THE FIELD,1401,558483
+10421,coco-30k,A traffic light sitting on the side of a road.,90587,181007
+10425,coco-30k,A float in a parade on a sunny day.,14329,38029
+10437,coco-30k,A small green bridge over a quiet looking road.,28052,483469
+10438,coco-30k,A passenger train that is going over a bridge.,55480,78892
+10449,coco-30k,A stop sign sitting right in a flowering tree ,38648,529777
+10464,coco-30k,An airplane is flying against a partly cloudy sky.,44505,69584
+10467,coco-30k,A side view of a train passing through a mountain trail.,24107,52790
+10477,coco-30k,A single giraffe feeding on some thin tree branches.,93114,196484
+10486,coco-30k,a fire hydrant on a city side walk with bushes,32666,499768
+10490,coco-30k,a close up of a street sign on a street corner,33868,26879
+10493,coco-30k,A blue road sign with arrows and the words Atlas Rd Pretoria.,61754,68838
+10497,coco-30k,I am unable to see the image above.,98098,31601
+10500,coco-30k,A green stop light that is hanging above the street.,18714,527379
+10506,coco-30k,a bus on a city street next to a traffic light,76318,567013
+10511,coco-30k,Seven giraffe are standing around a bush in a field.,47740,490741
+10514,coco-30k,AN orange version of the Eiffel tower in the middle of a city.,37838,109046
+10520,coco-30k,A line of people is getting on to a bus.,50763,47596
+10525,coco-30k,A group of buses sitting in a rural area.,43033,125645
+10529,coco-30k,A street sign with direction lights covered in black,49305,105537
+10545,coco-30k,A yellow and blue train traveling along tracks.,3650,143217
+10589,coco-30k,A red brick building with a street sign sitting outside of it.,34356,240767
+10590,coco-30k,A very cute flock of sheep in a grassy field.,93593,375763
+10598,coco-30k,A group of people walking down a sidewalk near a bus.,63135,552636
+10599,coco-30k,A few birds are on the roof of a house.,64165,15751
+10602,coco-30k,"An orange, white, and gray train is sitting at the platform.",70392,500423
+10609,coco-30k,THERE IS A CAT THAT IS SITTING ON THE PORCH ,89002,142719
+10611,coco-30k,An Amtrak passenger train is making it's way down the tracks next to some large hills.,71396,90057
+10632,coco-30k,A giraffe standing next to a forest on top of a field.,43478,542248
+10644,coco-30k,A red fire hydrant sitting on the side of a road.,97668,313888
+10664,coco-30k,Even a giraffe looks next to a sauropod.,54706,165543
+10670,coco-30k,Two zebras and a giraffe in a zoo enclosure. ,13549,461339
+10685,coco-30k,A sidewalk sitting along side of a street under a billboard.,30425,215356
+10687,coco-30k,A city street filled with lots of traffic.,88233,533378
+10694,coco-30k,The intersection of spring st and 6th avenue.,18665,421673
+10705,coco-30k,A subway terminal with passengers and luggage traveling.,26772,68128
+10716,coco-30k,A number of trains sitting in a warehouse,36870,129285
+10721,coco-30k,the bus is blue and is stopped. Some people are standing waiting for it,74423,270189
+10732,coco-30k,Volunteer firemen with their truck shooting out a jet of water,8047,127971
+10735,coco-30k,Articulated bus and taxi in light traffic crossing an intersection.,81097,408840
+10749,coco-30k,a police car between other parked cars one by a fire hydrant hum,94824,563040
+10763,coco-30k,A passenger bus that is driving down the street.,55022,42408
+10768,coco-30k,A man holding and pointing to a jumbo remote control in clear package in a store aisle.,29784,92332
+10787,coco-30k,A yellow bird sitting on top of a tree on a branch.,75089,451772
+10804,coco-30k,People getting ready to board a light plane on an airstrip.,58475,54344
+10807,coco-30k,a sign showing birds are not allowed in the area,76558,347099
+10816,coco-30k,people crossing a zebra crossing and vehicles standing,71297,480140
+10828,coco-30k,"A road with traffic lights, street lights and cars ",98888,513646
+10844,coco-30k,A giraffe bust hanging by a Rain Forest Cafe Sign.,60820,186073
+10854,coco-30k,A herd of sheep standing below very tall buildings.,89239,68291
+10887,coco-30k,A street sign hanging from the side of a metal pole.,95600,276731
+10912,coco-30k,Vehicle traffic in an uban area during winter.,38099,379086
+10918,coco-30k,The Stop sign has been hit and is leaning to the side.,48416,136400
+10920,coco-30k,A man is on the corner on a city street.,50376,315696
+10931,coco-30k,A street sign on the side of of a wooded area.,65250,226629
+10934,coco-30k,A giraffe in a dry savannah with dry shrubs,73334,275210
+10955,coco-30k,Stop sign at the intersection of Adams and Idaho streets.,3476,398525
+10960,coco-30k,A laptop computer on a table in the passenger cabin of an airplane.,71060,227656
+10961,coco-30k,A group of three parked buses in front of a tall building.,88568,409921
+10967,coco-30k,A train that is sitting on the tracks.,56281,159260
+10969,coco-30k,a black and white sign some trees fence and buildings,61205,576354
+10970,coco-30k,Bus merging through traffic at a busy intersection.,13678,551018
+10971,coco-30k,A giraffe walking in a sandy enclosure ,10596,404262
+10973,coco-30k,a large field full of sheep out in the outdoors,4320,64116
+10984,coco-30k,A park bench on the side of a lake.,51063,5820
+11007,coco-30k,A white and blue bus sitting on the side of tall buildings.,83297,497664
+11017,coco-30k,a man standing next to a red train near a train track ,82886,426175
+11018,coco-30k,cars parked near a all black corner store,49725,412676
+11070,coco-30k,A woman with a red backpack is on a bus.,8379,545594
+11097,coco-30k,A couple of people walking down a sidewalk with stars.,49750,169166
+11104,coco-30k,A couple of signs and vehicles on a road.,68827,463647
+11119,coco-30k,An orange bus parked next to a building.,22965,539975
+11121,coco-30k,A man standing on the side of a commuter train.,55286,12947
+11130,coco-30k,a number of birds flying near a nest ,84687,152388
+11147,coco-30k,A white fire hydrant sitting next to news paper dispensers at night.,48745,514249
+11150,coco-30k,A bird is perched on a large rock near the shore.,43016,55299
+11161,coco-30k,A very tall giraffe walks through the trees.,6980,398580
+11166,coco-30k,A wooden bench with snow in a  forest.,15203,56624
+11172,coco-30k,A man petting a giraffe whose face it over the fence ,70916,511654
+11204,coco-30k,A train riding on a track near a forest and traffic signs.,92825,6226
+11216,coco-30k,A traffic light hanging from the side of a wooden pole.,93566,151558
+11229,coco-30k,One giraffe sitting on the grass and another giraffe standing up. ,40715,407198
+11230,coco-30k,A green and white bus driving down a  city street.,42897,481550
+11235,coco-30k,A train sitting under a display inside a building.,89641,37678
+11247,coco-30k,A pair of shoes hanging over a street sign.,3671,573113
+11263,coco-30k,The sky is cloudy over a stop sign.,57220,2822
+11274,coco-30k,Some very pretty giraffes in a big grassy field.,21303,547783
+11280,coco-30k,A beautiful woman in a black skirt getting off a train.,3900,456638
+11288,coco-30k,a bus that is driving down the road,50250,58123
+11296,coco-30k,A group of men standing behind a man in a wheel chair.,44764,269172
+11297,coco-30k,A man wearing glasses with a bird over his right shoulder.,46289,67969
+11310,coco-30k,A young boy riding skis on top of a snow covered slope.,11500,384995
+11315,coco-30k,a couple of yellow poles are on the street,79718,28993
+11325,coco-30k,A sign near a wooden fence and a tree.,81232,428399
+11332,coco-30k,Three large turkies are walking through the dirt.,10971,343606
+11335,coco-30k,a couple of giraffes are standing in a pin,54834,577524
+11337,coco-30k,some people and some white sheep in their pens ,38719,395388
+11342,coco-30k,a pink hat and a cellphone on some weaved basket,98527,340637
+11356,coco-30k,many cars parked in a lot around several stores,96319,231768
+11373,coco-30k,a picture of a water hydrant with many snow. ,85725,102348
+11376,coco-30k,A person with a mask and other cover with umbrellas ,88345,383053
+11379,coco-30k,A colorful bus parked in a lot beside a tall building with many windows.,21165,460967
+11394,coco-30k,A dead end street sign sitting next to abandoned furniture and garbage,16560,150779
+11399,coco-30k,A simple wooden bench is in the woods.,45791,290595
+11403,coco-30k,Three giraffes are next to a cage of green food.,34898,577926
+11408,coco-30k,a small chicken is standing by a bench,37100,197870
+11412,coco-30k,A yellow fire hydrant that is missing it's top.,18339,240589
+11416,coco-30k,A traffic light with the letter B written on it.,77041,568110
+11418,coco-30k,a black and yellow fire hydrant is near the street,56697,404618
+11421,coco-30k,A train on the tracks out in the country ,64841,90155
+11425,coco-30k,A yellow double decker bus driving under a bridge.,58037,85956
+11426,coco-30k,A city street filled with lots of traffic.,74600,270556
+11446,coco-30k,A club sign hanging off the side of a building.,20144,557422
+11453,coco-30k,A herd of animals eating food inside of a pen.,82316,176906
+11457,coco-30k,A long horn sheep standing on top of a field.,19831,543713
+11465,coco-30k,A person sitting on a bench with lots of written signs.,72654,340922
+11480,coco-30k,A tiny bat is held by someone with a camera,76526,248395
+11481,coco-30k,A city bus moving along a road with many trees.,38617,449403
+11489,coco-30k,A back ho that is next to a pile of dirt.,48178,578713
+11499,coco-30k,A couple of kids standing around a red fire hydrant.,33932,127474
+11507,coco-30k,a woman is on a poster hanging outside,41567,381021
+11508,coco-30k,A bird is perched on the arm of a bench. ,82830,92377
+11523,coco-30k,many different colored signs people buildings and a street,44224,468115
+11534,coco-30k,"A lone, blue and orange bird sits on a bare tree.",54003,357041
+11535,coco-30k,A train in a trainstation with many people nearby. ,44450,30478
+11539,coco-30k,Small birds in the grass in the sun ,16375,405175
+11543,coco-30k,A large jetliner taking off from an airport runway.,13023,247394
+11544,coco-30k,People at a bus stop waiting on a bus.,4347,444493
+11550,coco-30k,People laugh at the antics of an elephant. ,24960,566941
+11554,coco-30k,A red bus parked in front of a building.,25333,424927
+11595,coco-30k,Street signs against the disorganized electric wire infrastructure in Jerusalem,67471,336873
+11596,coco-30k,A wooden bench placed in front of a brick wall.,55438,576941
+11619,coco-30k,The white train is at a platform at evening time.,39129,293333
+11625,coco-30k,a yellow and black train sitting on track ,83304,104893
+11635,coco-30k,The people are looking at the giraffes in the field.,57633,126766
+11638,coco-30k,The bird has a black head and yellow feathers.,51113,309452
+11643,coco-30k,The two young girls are petting the two goats.,38295,8690
+11652,coco-30k,Several cars are parked in front of a building.,51876,17627
+11655,coco-30k,"Birds fly overhead in a gloomy sky above buildings, a brick archway and an ornate clock.",37200,248793
+11661,coco-30k,A wild animal on a rocky hill with a few plants,84766,162634
+11677,coco-30k,the people are standing on a train track ,73221,36049
+11678,coco-30k,A car is waiting beside people standing on the sidewalk.,25788,198004
+11686,coco-30k,A newly married emo hipster couple sitting on a bench.,9056,235302
+11695,coco-30k,A man and woman sitting on a  red bench,85436,361948
+11699,coco-30k,A mama and a baby duck are swimming in the water. ,75477,107177
+11703,coco-30k,A crowd of people standing in the middle of a street.,97128,290248
+11712,coco-30k,A picture of four red Asian fire hydrants lined up.,77505,278570
+11725,coco-30k,A group of people including children and adults are riding on a small train.,37200,528595
+11730,coco-30k,A small bird perched on the lip of a teacup. ,32688,430238
+11739,coco-30k,a street light is next to a stop sign,12080,391321
+11740,coco-30k,A couple of cows tied to a fence in a city area.,21652,72514
+11741,coco-30k,A personal pizza decorated to look like an angry bird.,16166,484604
+11743,coco-30k,A large long train on a steel track.,46397,304365
+11751,coco-30k,A man in a suit and tie wearing a hat.,29567,557564
+11752,coco-30k,A bird sits on a rear view mirror,23039,483149
+11758,coco-30k,A landing jet airplane kicking up spray on a wet runway.,40505,351369
+11762,coco-30k,a train that is on a train track,24506,448786
+11763,coco-30k,Street intersection with stop sign near cement wall.,66449,578977
+11764,coco-30k,Fire hydrant covered in flowers near stucco house.,27805,310711
+11768,coco-30k,A train is driving down the tracks in front of a building.,23149,138196
+11784,coco-30k,A swan is floating down the river by the boat.,10820,17756
+11794,coco-30k,Three giraffes crossing dirt road into dry field,58722,290704
+11805,coco-30k,A man is shearing a sheep on a concrete pad.,11815,483038
+11807,coco-30k,Two giraffes rubbing their heads and necks together.,73183,184698
+11823,coco-30k,A girl uses a phone next to a dog,94259,430867
+11830,coco-30k,A fluffy sheep stands in a large field and looks at a fence.,8565,93887
+11836,coco-30k,a little giraffe sitting on the ground next to a somewhat bigger one ,82192,213399
+11842,coco-30k,This intersection has more pedestrians than vehicles near it.,80778,90616
+11857,coco-30k,A mama and baby giraffe are standing close to one another. ,9202,529187
+11868,coco-30k,this fire hydrant has a painting on it,70567,445766
+11871,coco-30k,A bench on a wooden plank in the water,31600,387388
+11874,coco-30k,a number of large air planes at terminals ,97127,400507
+11879,coco-30k,A large bird perched on top of a rock,38525,137538
+11890,coco-30k,"The tall, adult giraffe stands behind a fence near a wooden pole.",5583,454854
+11893,coco-30k,Roadway signs on post on sidewalk of large urban city.,97251,476841
+11909,coco-30k,A woman is sitting on a bench in front of the water.,3722,65170
+11925,coco-30k,A bunch of birds that are standing on a pier.,88526,398756
+11930,coco-30k,Several buses stopped on a night time street.,21857,150267
+11934,coco-30k,A couple of giraffe standing in a forest.,44453,498196
+11943,coco-30k,A street filled with traffic under a blue sky.,30442,429833
+11969,coco-30k,Three traffic lights are shown and they all read red.,2480,255036
+11970,coco-30k,A sign directs people towards four waiting lanes ahead.,63796,128110
+11979,coco-30k,Birds flying in the sky over the trees in the mountains.,2689,105734
+11981,coco-30k,street scene with marquee nearest advertising musical shows,65855,250427
+11996,coco-30k,A cat outside looking through a window. ,63483,277584
+11999,coco-30k,A white and black truck turning onto a street.,51438,474906
+12003,coco-30k,a field that ha a bunch of sheep in it,48755,580746
+12005,coco-30k,A close-up view of a green and yellow fire hydrant.,49632,197666
+12007,coco-30k,Two old fashioned buses parked on the side of the road.,29819,574425
+12012,coco-30k,A man sitting in the driver's seat of a beat up bus.,21502,434261
+12014,coco-30k,this is a photo of a large crowd of young adults sitting on a long row of park benches,5084,216581
+12031,coco-30k,a big blue bus that is parked next to some cars,41984,496680
+12036,coco-30k,A train going down the track near a city,90151,61268
+12050,coco-30k,a yellow bus that is next to a curb,52465,24195
+12057,coco-30k,there is a service truck that is behind a bus,85370,187240
+12064,coco-30k,Small bird standing on rope near open ocean.,67294,123932
+12075,coco-30k,"A picture of a yellow warning sign that says, ""stop ahead.""",35644,476936
+12086,coco-30k,A very skinny red fire hydrant with silver top and sides. ,77791,458950
+12094,coco-30k,there is a stop sign at the end of this cross walk,12272,69366
+12095,coco-30k,A baby giraffe is lying down in an enclosed grassy area while a larger giraffe is walking around.,96980,150576
+12103,coco-30k,a yellow and black train is coming down the tracks,72535,279621
+12106,coco-30k,there is a old train that is coming up the tracks,93328,150091
+12110,coco-30k,A city filled with lots of vehicles and pedestrian traffic.,66556,142472
+12125,coco-30k,A long train traveling along side of a mountain.,9035,380698
+12141,coco-30k,A passenger train that is pulling into the station.,23215,572178
+12145,coco-30k,there is a red stop sign on this street,39579,309173
+12157,coco-30k,A train crosses a bridge in a large city.,87380,562686
+12160,coco-30k,A bicycle carriage riding down a crowded street.,40935,362714
+12184,coco-30k,A city street filled with traffic and traffic lights.,87196,425874
+12239,coco-30k,A yellow taxi cab sitting below tall buildings.,86906,322864
+12250,coco-30k,A fire hydrant that has been painted many colors in a tropical area.,38485,184778
+12262,coco-30k,A group of birds all grooming themselves in shallow water.,91189,367876
+12281,coco-30k,A very tall building sitting on the side of a road.,32835,209901
+12297,coco-30k,A woman and a dog sit on a city bench in this black and white photograph.,12634,198176
+12300,coco-30k,A view of someone in the sky parachuting to the ground.,85223,137265
+12325,coco-30k,A couple of giraffe standing next to each other.,2932,364075
+12368,coco-30k,a red traffic light sitting next to a  brick wall.,70298,417716
+12381,coco-30k,a lady and man standing next to a fire hyrdgen,16858,339058
+12388,coco-30k,Multiple lane road in large city on sunny day.,32371,365611
+12390,coco-30k,Commuter rail trains on tracks in large urban area.,76388,520503
+12401,coco-30k,A train is being driven down the railroad tracks.,43353,263866
+12410,coco-30k,A train pulling into the station in a city.,77261,155443
+12425,coco-30k,Two birds that are sitting in a marsh area.,5499,4283
+12429,coco-30k,A very long blue and white bus pulling out of a parking lot.,47014,289883
+12432,coco-30k,A snowy city street with a french stop sign.,80689,16931
+12447,coco-30k,a line of red double decker buses driving down the road ,93256,113828
+12481,coco-30k,A red fire hydrant is in the snow near a mountain.,8069,416405
+12490,coco-30k,Someone walking down the street and street lights and a one way street sign,25418,481325
+12491,coco-30k,A bunch of people standing in the street near the Whitehouse,76535,367275
+12499,coco-30k,A bench with a bunch of stuffed animals and other items on it,14098,200231
+12500,coco-30k,Four people sitting on a bench looking at the water,87398,395749
+12508,coco-30k,A woman standing next to statues of giraffes.,88538,418109
+12523,coco-30k,A sheep being pet by a group of people.,50697,564098
+12529,coco-30k,A train coming down the tracks in a city. ,23932,301333
+12536,coco-30k,An old passenger trolley is on the street.,20088,376625
+12582,coco-30k,OLD RUSTED BOXCARS STILL SITTING ON A SET OF TRACKS,44233,91954
+12587,coco-30k,An elephant with a person on top of it in a street. ,96247,300246
+12598,coco-30k,A empty bench in a grassy field with yellow flowers surrounding it and a lake and mountains in the background.,73728,270381
+12601,coco-30k,Street signs at the corner of Wadsworth and Amherst,6500,48546
+12633,coco-30k,a nice train travels next to some trees ,34142,230212
+12638,coco-30k,a person taking a photo of a traffic light on a city street ,76771,435312
+12649,coco-30k,A train goes down the side of a mountain in the snow. ,24106,571746
+12651,coco-30k,The railroad worker is standing near the end of the train.,37356,441216
+12654,coco-30k,The animals are grazing and eating in the grass.,23939,154028
+12657,coco-30k,The clock has pictures of different birds on the numbers. ,59477,357254
+12682,coco-30k,The back end of a bus with a Bus Stop sign in the foreground.,19505,565269
+12700,coco-30k,a trio of giraffes running through golden grass,15908,329939
+12701,coco-30k,a photo of a train on a bridge above a river,95462,514722
+12723,coco-30k,A train is traveling fast down a track. ,57432,123663
+12735,coco-30k,a long green and white bus driving down the road ,82887,252639
+12750,coco-30k,A fire hydrant with a tire underneath it.,19974,152465
+12754,coco-30k,A street view of on coming traffic underneath a street light.,35967,51089
+12762,coco-30k,Man sitting in an innertube with a hat on the Sidneyville. ,32774,390283
+12784,coco-30k,a green sign on a pole with a street light,50953,199257
+12788,coco-30k,a city bus drives down a street next to a building ,84063,282366
+12793,coco-30k,A giraffe walking around in a fenced area in a zoo.,85339,112634
+12809,coco-30k,A couple that are sitting on a bench under a umbrella.,72518,493321
+12835,coco-30k,a yellow pole that has a meter on top of it,18814,203483
+12848,coco-30k,a couple of buildings that has some cars outside of them,95651,122051
+12850,coco-30k,sheep in a pen with some hay to eat,78407,255990
+12853,coco-30k,A green double decker bus pulling into a parking lot.,15014,232807
+12859,coco-30k,A man is holding a couple of traffic lights on the side of the road.,30301,554537
+12880,coco-30k,A double deckers buss full of people taking part in a parade.,93682,11494
+12892,coco-30k,A train on some tracks above a city area.,29425,367747
+12940,coco-30k,Passenger bus stationary in traffic on city street.,12876,50124
+12941,coco-30k,A colorful bird is perched on a branch.,15136,163460
+12946,coco-30k,A red fire hydrant on an urban street.,99830,344930
+12951,coco-30k,A man pushing a wheelchair on the street.,56500,286544
+12974,coco-30k,the back of a city bus as it drives down a street,73173,496207
+13000,coco-30k,a person sleeping on a side walk near a fire hydrant ,85525,302512
+13011,coco-30k,Twin fire plugs are planted just a few feet apart on the grassy strip,75830,516540
+13014,coco-30k,The blue trailers are being hauled by a train.,58145,93236
+13017,coco-30k,A long red wall with car brake lights reflecting off it,50150,113935
+13018,coco-30k,A stop sign and street signs next to a brick building.,22418,451621
+13019,coco-30k,A group of giraffes in a grassy area by fences.,46822,402619
+13024,coco-30k,A view of a bus sitting on a street corner in a city. The picture looks old.,14144,185943
+13027,coco-30k,An old double decker bus painted red and white.,73227,486912
+13028,coco-30k,A blue and white bus parked in front of a motorcycle.,46591,20979
+13043,coco-30k,A fire hydrant that is sitting on the sidewalk.,34734,190664
+13046,coco-30k,a piece of cloth is laying on the floor,47557,46633
+13054,coco-30k,a woman is standing on a set of train tracks,92869,554348
+13069,coco-30k,a street light is on at the top of a hilll,94552,273617
+13075,coco-30k,a big bird stands on top of a wooden log ,40805,546298
+13083,coco-30k,A red double stacked bus traveling down the road.,27311,408950
+13109,coco-30k,People sitting on a patch of grass in sand with an umbrella,73610,78720
+13145,coco-30k,An African elephant walks through a patch of swampy brush.,56262,366316
+13171,coco-30k,"A cat, trying on its owner's high-heeled shoes.",50318,74013
+13175,coco-30k,A passenger train is at the train station.,62739,502510
+13180,coco-30k,Woman laying head on pillow with a cat on it,42606,418275
+13194,coco-30k,Several boats sit on the water of the lake. ,82265,432798
+13201,coco-30k,A man standing next to a truck near a forest hillside.,64671,192607
+13211,coco-30k,A large elephant standing in a forest with a red blanket on it's back.,54958,563797
+13223,coco-30k,A woman with a red umbrella is walking two dogs in the snow.,65151,512836
+13238,coco-30k,A man placing a beach umbrella on top of his roof.,69325,511136
+13260,coco-30k,A bear shaped full jar of honey sits on a table,52722,260713
+13262,coco-30k,A man walking down the street carrying a suitcase.,27319,422836
+13283,coco-30k,Cows graze between a peaceful river and a farmhouse.,14042,30113
+13306,coco-30k,A vase of flowered branches sitting on a chair in a backyard.,6039,472399
+13308,coco-30k,Clothes hanging on a rope over an unfinished patio.,95805,408057
+13326,coco-30k,Couple sailing a large sailboat on calm water. ,99176,83067
+13335,coco-30k,Lots of luggage sitting on the ground at an airport ,12419,516214
+13343,coco-30k,Two elephants in a herd playing with each other.,55622,237797
+13353,coco-30k,A dog running in a field with people around.,79821,413704
+13366,coco-30k,A train riding through tracks in a large train station.,56939,287725
+13369,coco-30k,A cat standing on an open oven door peering into the oven.,51845,318722
+13419,coco-30k,A man making the live long and prosper sign from star trek.,63227,32056
+13422,coco-30k,A beautiful sandy beach with a grass umbrella next to crystal blue water.,45741,556420
+13424,coco-30k,People are crossing a street with umbrellas on a rainy day.,49100,534428
+13427,coco-30k,A girl with blue hair is taking a self portrait. ,88406,16598
+13432,coco-30k,A dog laying on the grass with a frisbee.,806,349964
+13457,coco-30k,A herd of cattle grazes in a field near a tree.,50337,299271
+13465,coco-30k,Two men squatting outside a store looking at a frisbee.,4200,543895
+13468,coco-30k,An elephant and a bunch of cattle at a watering hole. ,52660,194411
+13471,coco-30k,A black cat laying on top of a suitcase in a room. ,69799,45830
+13483,coco-30k,Three young children who appear to be impoverished stand together in the street.,31525,531581
+13486,coco-30k,Semi truck parked on the street in front of a building.,45709,570516
+13504,coco-30k,this is an image of a yorkie in a small bag.,94193,289716
+13510,coco-30k,A dirty dog holds a stick in its mouth in the winter.,35722,163684
+13512,coco-30k,People with elephants doing various activities in a river.,7306,465180
+13514,coco-30k,A calico cat standing on top of an upholstered chair.,75106,290659
+13524,coco-30k,A man carrying apiece of luggage on a sidewalk.,12898,170950
+13555,coco-30k,A line of people checking in their luggage at an airport.,31090,576820
+13563,coco-30k,A harbor filled with boats surrounded by buildings.,27089,62296
+13565,coco-30k,A steel truss bridge carries a roadway over a rail yard.,75367,14380
+13574,coco-30k,A cat sitting on a pan in an oven.,43425,35074
+13601,coco-30k,A black and white photo of a man running across the street.,51760,380993
+13603,coco-30k,A MAN IN A SHIRT AND TIE SMILING FOR THE CAMERA,23143,253746
+13619,coco-30k,A man looking after an elephant in some exotic country.,57628,233023
+13625,coco-30k,A young elephant walks near a herd of other elephants.,54805,134199
+13645,coco-30k,A cattle runs across the grassy field in the day.,38262,192685
+13651,coco-30k,a red and a black suitcase a rug  and some flowers,12891,52712
+13671,coco-30k,A man stands outside a shop selling various items.,45829,273416
+13684,coco-30k,A convoy of dump trucks make their way past the supermarket.,76147,241273
+13692,coco-30k,A man and woman riding on an elephant.,8853,549268
+13697,coco-30k,A parking meter sitting on a sidewalk next to a parked red car.,4148,418435
+13716,coco-30k,A group of muddy elephants standing by rocks.,8328,54718
+13727,coco-30k,A man holding an umbrella next to a frozen over fire hydrant.,10085,339678
+13737,coco-30k,A STREET WITH CARS AND CONSTRUCTION WORKERS WORKING.,11292,180013
+13741,coco-30k,A group of people at a party sitting next to a red umbrella.,56968,506874
+13754,coco-30k,A large ship sailing across a lake next to shore.,17276,113413
+13757,coco-30k,A dog swimming in the ocean by itself.,31398,566264
+13774,coco-30k,A cat lies asleep on top of a remote control.,94155,168817
+13791,coco-30k,A suitcase bag packed with roller skates hanging from the top and back of it.,67282,9679
+13809,coco-30k,a dog following a man on his horse in a field,39745,79229
+13841,coco-30k,Small kitten warming up to a shy dog.,4769,247428
+13843,coco-30k,A woman carrying a red piece of luggage next to a chair.,58364,209346
+13852,coco-30k,two cats in an office space looking at the camera,34794,121112
+13865,coco-30k,A woman in a robe has a big umbrella.,11486,260370
+13878,coco-30k,A man in a mask holding a sign,40713,203747
+13897,coco-30k,A light house on an island surrounded by sail boats.,44923,22667
+13918,coco-30k,A family pet who has gotten its head stuck inside a article of clothing.,63439,410252
+13924,coco-30k,A yellow dump truck parked on a lot.,95975,356507
+13928,coco-30k,A large brown cow laying on the ground in a penn.,47307,218752
+13940,coco-30k,God looking at orange cat that is standing on a stool. ,93832,177529
+13956,coco-30k,two train cars one is black and the other is white,40807,270048
+13970,coco-30k,An elephant statue has pink accouterments on it.,49410,136173
+13974,coco-30k,Man standing on a stage in front of a microphone.,85808,454148
+14022,coco-30k,A baseball player taking a swing at a ball,74008,176362
+14039,coco-30k,A man standing next to train tracks with bags of luggage.,20751,356427
+14042,coco-30k,A cat wearing a bow tie standing on a blue rug.,56560,369817
+14049,coco-30k,A large orange cat laying on top of a blanket.,16593,279159
+14060,coco-30k,A group of people sitting on yellow benches next to a tall building.,65067,170992
+14086,coco-30k,"A person with two dogs, and another with an umbrella, walking down a road in a park.",57412,509497
+14107,coco-30k,A piece of luggage painted with the Eiffel tower on the side of it.,86995,410849
+14131,coco-30k,A cat is playing in a plant on the side of a house.,32551,301107
+14139,coco-30k,A large gray elephant walking through a marsh.,7439,109265
+14142,coco-30k,A chair made out of old suitcases and containers.,39611,259824
+14149,coco-30k,A wild animal walking across a grass covered field.,29395,221477
+14157,coco-30k,A man sitting in a chair under an umbrella next to a railroad crossing.,21806,343963
+14165,coco-30k,A man sitting in the driver seat of a truck on a cell phone.,81983,267363
+14188,coco-30k,A large group of trains parked next to each other on railroad tracks.,35327,263884
+14201,coco-30k,a yellow and red train on its track,54207,378844
+14207,coco-30k,COLORFUL BRIGHT EYED CAT SURROUNDED BY ALL BLACK AND WHITE BOTTLES AND CANS,28090,369601
+14208,coco-30k,People are sitting at the beach surrounded by tiki umbrellas.,31797,365928
+14210,coco-30k,Woman in white shirt next to an elephant.,43062,207774
+14212,coco-30k,Some cows eat grass together in a field. ,30954,235857
+14232,coco-30k,A living room scene with a dog and a cat sleeping on the floor.,23460,229342
+14242,coco-30k,A lot of tennis rackets that are on the ground.,92715,188318
+14245,coco-30k,A group of small boats floating down a river.,75302,348496
+14272,coco-30k,A body of water with boats in city buildings in the background.,69673,514681
+14281,coco-30k,A boat goes across the water in front of buildings.,88986,166979
+14284,coco-30k,A two story boat sailing on a crystal blue body of water.,36146,77184
+14291,coco-30k,A water buffalo with long horns standing in a wooded area behind a wire fence.,98276,352307
+14296,coco-30k,An elephant is walking forward in a field.,257,420230
+14299,coco-30k,some elephants in a field of grass near a tree,79999,118584
+14310,coco-30k,A businessman is sitting in a chair and smiling for a photo.,55027,163682
+14327,coco-30k,a man sitting in a life guard tower under an orange umbrella.,3642,229184
+14333,coco-30k,A cow walking through the middle of a crowded sidewalk.,84920,133078
+14337,coco-30k,An elephant stands in the grass staring out.,88673,370749
+14348,coco-30k,A man holding a brown dog and a video camera.,54185,8787
+14359,coco-30k,A man holding a white frisbee walking on top of a green grass covered field.,63383,200961
+14361,coco-30k,A gray tiger striped cat sitting on a piece of blue luggage.,99460,238302
+14391,coco-30k,A little girl holding a green umbrella on a sidewalk.,85118,85852
+14396,coco-30k,A white truck with a shovel attached to the front of it.,39767,291404
+14405,coco-30k,A street scene with a large truck turning a corner.,76060,236000
+14408,coco-30k,A woman kneeling down to an orange cat on a lap top computer.,46296,230501
+14418,coco-30k,A white truck with a black back filled with people.,96891,501153
+14422,coco-30k,A large frosting teddy bear sitting on top of a pink cake.,4703,218687
+14439,coco-30k,A piece of luggage is ready to go with cold wear on top for quick usage.,74819,125952
+14444,coco-30k,A cat laying on a blanket in a cage. ,40225,153966
+14445,coco-30k,a white cat sleeping in a wicker chair covered with a blanket,41329,519716
+14462,coco-30k,An animal that is in the snow by themselves.,83957,109319
+14477,coco-30k,A cat sits on an open laptop. ,11003,507301
+14486,coco-30k,A woman walking down a road holding an umbrella.,37768,431364
+14489,coco-30k,An open laptop computer with a cat laying on it.,880,351975
+14490,coco-30k,Two young ladies petting a young calf on a farm,33396,264594
+14515,coco-30k,A man standing on top of a boat next to a man in a straw hat.,67685,208107
+14525,coco-30k,A red Frisbee floating in a lake with dark water.,22747,417193
+14535,coco-30k,The blue dump truck rides down the street next to the houses.,1641,454382
+14540,coco-30k,A street scene with a large truck driving by.,30341,145873
+14543,coco-30k,A bald man with a beard wearing a polka dot bow tie.,50784,473109
+14546,coco-30k,A brown and white dog sitting on the end of a couch.,39710,510383
+14585,coco-30k,A cat is laying in an empty suitcase with a fluffy tail hanging over.,17846,324857
+14592,coco-30k,A stuffed animal has been placed inside of blankets.,71152,302221
+14594,coco-30k,Two large and one baby elephant walking through the marsh.,87119,54728
+14602,coco-30k,A man is at an airport with luggage. ,15612,335814
+14638,coco-30k,A large black semi parked in a parking lot.,70249,123131
+14642,coco-30k,A yellow duck boat floating on top of a lake.,67177,133928
+14653,coco-30k,"Legs with striped black socks, black shoes and a red and white Pokka dot umbrella on the floor.",65324,200807
+14654,coco-30k,A herd of elephants in the wild near a river.,5937,2315
+14673,coco-30k,A large black bear sitting on to of a stuffed animal.,99906,313420
+14674,coco-30k,Collage of a clay cow in a paper boat in a music sheet sky,41733,218911
+14680,coco-30k,A boat is parked near a dock on a lake outside a building.,1275,332141
+14686,coco-30k,A group of young people holding hands standing in front of a tall building.,19093,67502
+14697,coco-30k,Wild animals standing in a  forest next to a river.,73103,573626
+14711,coco-30k,A large brown dog standing next to a home plate.,63081,307265
+14732,coco-30k,A close up of a black and white cow with three cows in the background.,31708,134594
+14746,coco-30k,a funny cat in front of a tv monitor,87777,76619
+14778,coco-30k,A siamese cat sleeping next to a brown teddy bear.,74072,546896
+14780,coco-30k,a woman in a short white skirt reaching for a ball.,16399,434486
+14791,coco-30k,A man riding on the back of a small boat.,49040,217468
+14819,coco-30k,A man sitting in front of a microphone at a table.,7255,182334
+14823,coco-30k,A woman with a polka-dotted umbrella and a grey shirt reading a pamphlet.,78178,126564
+14833,coco-30k,A large black pick up truck with a dog riding on it's flatbed.,54913,260699
+14836,coco-30k,a person laying on a boat in water,71612,282206
+14846,coco-30k,Black and white photograph of elephants walking through a street.,60408,90640
+14849,coco-30k,A pile of luggage sitting next to a  lamp.,99568,387470
+14852,coco-30k,A blue and green plaid tie with a flag pin on it.,91585,495288
+14857,coco-30k,A beautiful woman in short shorts standing next to a river filled with elephants.,69835,444719
+14866,coco-30k,A black and orange cat laying on top of an umbrella.,89077,482589
+14871,coco-30k,A brown cow standing on the side of a road.,33383,230262
+14880,coco-30k,a large gray elephant standing next to a crowd of people.,29271,17282
+14892,coco-30k,Two men in bow ties standing next to steel rafter.,59639,580197
+14904,coco-30k,A cat sitting on a chair with a bag under its  paw,97129,363853
+14922,coco-30k,A cat standing on top of a laptop computer.,67774,237399
+14925,coco-30k,A group photo of boys in front of a building.,64259,125873
+14927,coco-30k,A cup filled with umbrellas and canes next to a white wall.,46545,288000
+14930,coco-30k,A grey cat starring at a hand with a donut.,65698,362289
+14933,coco-30k,An orange and white cat laying on top of black shoes.,53328,142891
+14935,coco-30k,A boy holding an umbrella standing on a street.,77583,37875
+14950,coco-30k,a male is riding an elephant next to some water,36537,324040
+14965,coco-30k,A baby elephant panting on a white canvas.,54478,490860
+14992,coco-30k,A harbor filled with boats floating on water.,5833,342334
+14996,coco-30k,A white semi truck traveling down a road.,66379,251785
+15005,coco-30k,A parking meter sitting in front of a brick building.,9351,162366
+15013,coco-30k,A train with people sitting on it traveling through a countryside.,41886,190204
+15018,coco-30k,a man riding a skateboard with his dog.,4490,45175
+15033,coco-30k,Three elephants walking along a river near a jungle.,31228,96654
+15038,coco-30k,A group of people walking in the rain holding umbrellas.,40519,553057
+15040,coco-30k,A woman holding a pink umbrella walking in the rain.,17472,369393
+15056,coco-30k,a toy holding a paper umbrella on a tight rope.,47751,128417
+15077,coco-30k,A purple and yellow train traveling down train tracks.,50525,410141
+15088,coco-30k,A yellow truck filled with passengers driving down a  street.,57765,335670
+15097,coco-30k,A brown and white cow in grassy area next to fence.,18251,307421
+15124,coco-30k,A parking meter with a reserved space bag over it's right side.,60833,473728
+15131,coco-30k,Cat with a light colored bowtie lying on floor.,32590,196664
+15132,coco-30k,A man in glasses and tie pointing his finger.,71234,389419
+15147,coco-30k,A man standing next to suitcases and bags.,93805,341469
+15148,coco-30k,A man in the ocean with a dog on a surfboard.,12186,462728
+15155,coco-30k,Many boats are docked at the harbor of a large city.,26413,193380
+15163,coco-30k,"People laying in chairs, walking, and playing in the water on the beach.",70375,207844
+15183,coco-30k,BLACK AND WHITE PHOTO OF WOMAN HOLDING UMBRELLA,519,240213
+15184,coco-30k,pretty cat hiding inside of a brown suitcase,6375,87377
+15196,coco-30k,Cows are walking down a street near houses.,52584,494140
+15202,coco-30k,Two elephants walking through a lush green field.,90995,250564
+15209,coco-30k,A man sitting at a table wearing a shirt and tie smiling.,25624,145751
+15216,coco-30k,A trash truck is next to a glass with a straw.,30368,486369
+15222,coco-30k,A black dog running in a pen with a horse.,44959,336568
+15228,coco-30k,A little pit bull dog is sitting on a floor board of a car.,52868,537574
+15232,coco-30k,A woman standing in front of a mirror with bright blue hair.,9566,258762
+15233,coco-30k,Nothing is quite as soft as a young puppy.,45,251572
+15287,coco-30k,A group of boats floating on top of a lake.,3857,67788
+15289,coco-30k,A cat sleeping on top of a pair of shoes.,36201,576701
+15294,coco-30k,A smiling woman shows a hard shelled case.,7682,441995
+15312,coco-30k,A car parked in a metered parking spot.,94877,321195
+15316,coco-30k,Two people walking under an umbrella and another group of people walking down a city sidewalk.,45093,251910
+15320,coco-30k,A woman laying on a bed pointing at a pony picture on a pillow.,49706,454478
+15326,coco-30k,A big green Ford F250 Pickup truck parked in the city lot,16810,39468
+15329,coco-30k,A row of parking meters sitting in a park.,53456,333605
+15330,coco-30k,A child is pushing a loaded luggage cart.,7029,33441
+15339,coco-30k,A group of people walking through a field under the sun.,39284,107851
+15347,coco-30k,A very large elephant reaching its trunk out to a crowd.,85201,296745
+15355,coco-30k,A man in cowboy hat riding a horse around cows.,18234,342165
+15376,coco-30k,A man wearing a tie and a jacket.,20015,515347
+15378,coco-30k,A train topped with tanks traveling down train tracks.,19244,377879
+15383,coco-30k,A long haired cat sitting next to an open door.,54694,522909
+15390,coco-30k,"People inside a commuter train, with their luggage and bicycles.",22263,114049
+15394,coco-30k,A man in a suit lean over his seat.,98394,425866
+15404,coco-30k,A woman and a dog sitting on the ground.,62920,182805
+15419,coco-30k,A close up of a dog eating something on its bed.,67966,209286
+15436,coco-30k,A group of children are sitting together wearing dresses and suits and ties.,38851,255592
+15440,coco-30k,A teddy bear sitting at a computer desk with headphones on.,27612,411405
+15463,coco-30k,A group of young women holding umbrellas while walking down a street.,82881,281759
+15470,coco-30k,Two kites sail high in a clear blue sky.,42059,351621
+15476,coco-30k,two road workers with one directing the traffic,13520,472942
+15490,coco-30k,A brown and white cow lying in a green pasture.,30018,343629
+15498,coco-30k,A large wholly yak with big horns is standing in the grass.,32080,103257
+15501,coco-30k,A person walking with an umbrella next to a large tent filled with people,48434,249156
+15529,coco-30k,A person looking over the water at large boats.,56018,247306
+15531,coco-30k,There is a red car being towed on a truck,11433,391415
+15537,coco-30k,Two row boats are laying upside down in the woods.,74545,561335
+15540,coco-30k,A purple truck parked in parking lot next to an apartment.,11122,60677
+15551,coco-30k,A boy in a tie is bending down over a bowl.,50315,62297
+15567,coco-30k,A couple of cows on a grassy field.,62919,378968
+15610,coco-30k,A bull looking out of a wooden fence.,95168,314495
+15611,coco-30k,A man leaning against a desk wearing a business suit.,59971,312889
+15625,coco-30k,A brown bear walking on a ledge with trees in the background.,28227,235064
+15626,coco-30k,A baby elephant walks in a fenced area next to old wood and a purple sun umbrella on the other side on the fence.,21512,402123
+15628,coco-30k,"A small, brown dog holds a green toy in his mouth as he runs in the dirt.",65478,149005
+15629,coco-30k,Parking lot full of different colored semi trucks.,31833,573943
+15652,coco-30k,These suitcases are sitting next to a chair.,88733,480652
+15653,coco-30k,Two people sitting in a room with luggage,60237,267643
+15668,coco-30k,A group of men enthusiastically caught in mid air at the same time.,7797,296657
+15671,coco-30k,Obama speaking from at podium at the London Summit in 2009.,92519,359126
+15675,coco-30k,a male in a black shirt  playing frisbee on some grass,29006,115796
+15678,coco-30k,"A person in a car wearing dark glasses, a shirt, and tie.",55511,562155
+15698,coco-30k,A gray tiger cat sitting at a wooden table on a chair.,63115,26942
+15712,coco-30k,A elephant running after a dog on a mud flat.,45644,237864
+15730,coco-30k,Two very pretty cats on the floor near each other.,60610,553761
+15734,coco-30k,A room is cluttered with suitcases and boxes.,21313,556120
+15736,coco-30k,A cow attempting to get water from a leaking pipe.,49640,310618
+15747,coco-30k,The bear likes to swim in the water.,55582,301344
+15751,coco-30k,A woman is hitting a ball with a tennis racket.,37054,153822
+15752,coco-30k,Two elephants are walking through some green bushes.,45434,415434
+15806,coco-30k,People walking in a field surrounded by a stone wall near a cow.,78415,350959
+15820,coco-30k,A black and white cow standing next to a wire fence.,88958,423336
+15821,coco-30k,A large black dog with long hair standing on steps.,63549,81766
+15834,coco-30k,a man in glasses and a tie stand on concrete,70601,573363
+15835,coco-30k,A person standing by a truck with many bananas on the back.,65593,416337
+15844,coco-30k,A large herd of cattle crossing a country road.,3424,410265
+15852,coco-30k,A train with cars going down the tracks in the country.,71499,25346
+15855,coco-30k,An unmanned boat is in the ocean water.,95755,240329
+15856,coco-30k,A man throwing a frisbee in front of a sign point in the direction of the toilet.,14057,563964
+15866,coco-30k,People with suitcases stand on a walkway underneath a clock.,53663,174690
+15875,coco-30k,A garage with the door open to show a group of people sitting in chairs and a dog.,67304,186412
+15890,coco-30k,a fleet of naval ships in the ocean,94895,502168
+15905,coco-30k,Two elephants are eating some leaves by the road.,32627,97230
+15908,coco-30k,Black and white puppy snuggled between a blanket and a pillow. ,44720,504142
+15944,coco-30k,an old fashioned table holding onto some suitcases ,27832,304159
+15963,coco-30k,A long train traveling past passengers on a platform.,52327,270810
+15976,coco-30k,Guy riding in his boat with thee dogs,45754,573759
+15984,coco-30k,A man paddles a boat while his passenger relaxes in the back.,51061,575637
+15985,coco-30k,A white cat sitting inside a kitchen sink.,32096,463611
+15997,coco-30k,A baby elephant plays in the water next to an adult one,3011,185837
+16017,coco-30k,Many boats tied to the edge of the bank.,37613,534213
+16027,coco-30k,Photo of a cat stuck high up in a tree.,64232,514396
+16033,coco-30k,A business man walking along side the baseball field.,92103,357317
+16049,coco-30k,Rows of suitcases on carpet with crate in background.,28831,108408
+16067,coco-30k,People ride an elephant through a path in the forest.,44678,196989
+16073,coco-30k,Cat in window sill of colored panes on building,865,219485
+16098,coco-30k,A dog sitting on the grass looking at a fake cow that is lit up at night.,27002,90366
+16101,coco-30k,A harbor area with boats and a carousel in the background.,10260,559417
+16109,coco-30k,Men in blue with hats are riding elephants.,15034,320743
+16112,coco-30k,Three cows on grass have a white stripe.,18640,373904
+16125,coco-30k,An old fashion red truck has its hood up near a dog and lady. ,58998,171539
+16128,coco-30k,A small parade of folks in traditional dress that are on parade.,33987,295451
+16129,coco-30k,A small herd of elephants walking together through a watering hole.,17566,478374
+16131,coco-30k,Two men in suits and ties next to plant.,18942,462929
+16134,coco-30k,A little girl is in store with an umbrella.,89765,12269
+16139,coco-30k,A black suitcase with a handle and white background.,13454,304545
+16141,coco-30k,black teddy bear placed in front of mirror,16835,17769
+16142,coco-30k,Two elephants walking on cement next to wall,51241,97610
+16148,coco-30k,A group of elephants stand under a waterfall.,79982,287574
+16150,coco-30k,A herd of animals standing in a large field.,79189,479075
+16166,coco-30k,A person standing next to a vehicle on a street.,19539,567205
+16185,coco-30k,A group of picnic tables with umbrellas with the umbrellas folded down.,36080,213356
+16189,coco-30k,A brown and white cat resting in someones shoe,65610,235274
+16193,coco-30k,A cat sitting beside a laptop on a desk.,70193,403817
+16215,coco-30k,An empty boat in the water near a tree,82177,365098
+16216,coco-30k,Couple wearing hats enjoy a calm elephant ride with tour guide in front,99737,28540
+16232,coco-30k,A truck is carrying bicycles in the back.,18265,229391
+16241,coco-30k,Two boats tied to the edge of a dock.,71479,539673
+16247,coco-30k,A stop sign stand next to the branches of a tree. ,75695,456768
+16252,coco-30k,A grey and black cat next to keyboard and monitor.,4044,60792
+16254,coco-30k,Black and white photograph of people with surfboards next to a car.,91581,414934
+16268,coco-30k,Looking across the ocean at sailboats on a sunny day,62355,233994
+16284,coco-30k,a cow walking on a city street near people ,41080,430073
+16300,coco-30k,A herd of cows walking along a grass covered field.,37551,9603
+16305,coco-30k,An old mattress near parked trucks in the grass,64185,140435
+16318,coco-30k,An elephant in a zoo near a watering hole.,43649,431159
+16331,coco-30k,Cows lounge in a field with a mountain backdrop.,32984,332318
+16342,coco-30k,A young man leaing a cow down a rural country road.,94827,354242
+16347,coco-30k,A large panda bear sitting on top of a wooden post.,81166,388766
+16361,coco-30k,A women who is holding a small child in a room with lots of luggage.,48329,79544
+16374,coco-30k,A yellow cat standing inside a box with tissue paper.,52484,262758
+16380,coco-30k,A dog has made a bed on a stack of plastic chairs.,86051,104137
+16408,coco-30k,A side rail inside of a building. ,65702,302867
+16421,coco-30k,A hairy brown cow laying on top of a field.,23485,76155
+16422,coco-30k,A can sitting on a wooden table next to a window.,52764,565954
+16430,coco-30k,A shaggy dog lying on a green and blue blanket.,39868,503668
+16435,coco-30k,Several people in a canoe with oars on the river.,57794,311327
+16464,coco-30k,A very cute brown dog with a disc in its mouth.,29751,347950
+16470,coco-30k,Black and white dog protecting yellow flying disc in open grassy field.,99300,303314
+16471,coco-30k,A rowboat set next to a dock in a river.,30746,127761
+16482,coco-30k,A small cat sitting under a wooden table.,74586,279386
+16485,coco-30k,A truck is parked on the side of a busy road.,97854,83214
+16486,coco-30k,A large group of different people standing together.,10496,500514
+16500,coco-30k,A boat sits in the harbor along side other boats.,39313,575441
+16505,coco-30k,A man and women rest as there dog stands on the trail.,683,147471
+16506,coco-30k,A open suitcase with a book on a table.,77566,473433
+16552,coco-30k,A train with several cars is on a train track. ,92240,365386
+16563,coco-30k,Neatly folded dress shirts and a tie sit on top of a counter.,61590,262460
+16577,coco-30k,A blue piece of luggage sitting on top of a wooden chair.,64976,226368
+16591,coco-30k,A dog that is jumping in the air looking at a frisbee.,32675,575357
+16595,coco-30k,Two boats that are sitting in the water.,13588,142942
+16596,coco-30k,A man stands with a flag-decked statue depicting a child with piles of luggage.,88308,559364
+16624,coco-30k,A very big elephant that is keeping an eye on the photographer. ,81150,408221
+16635,coco-30k,They are holding a frisbee together while hugging each other.,37710,305993
+16663,coco-30k,three adult brown bears standing around staring at something,68032,112573
+16690,coco-30k,An elephant is seen wandering around on a sunny day.,50809,426687
+16706,coco-30k,A black and white kitten sitting on top of a laptop computer.,11686,425027
+16729,coco-30k,A truck that is pulling a boat behind it.,74586,496845
+16738,coco-30k,A cat up on a desk drinking milk from a glass.,319,236234
+16739,coco-30k,A group of people and elephants on a street.,21043,24097
+16754,coco-30k,The dog lays on the old dirty blanket ,58824,383448
+16757,coco-30k,A couple of cars on a city street.,84912,396338
+16765,coco-30k,there is a german sherpard sitting on the floor with a stuffed bear,90586,559778
+16773,coco-30k,A man holding a baby in a white baptism outfit.,42486,151742
+16774,coco-30k,there is a red and silver bullet rain at a train stop,25851,545040
+16775,coco-30k,there is a yellow and silver train at the train station,70308,516224
+16776,coco-30k,A woman reaching in her purse while holding an umbrella.,97406,250137
+16785,coco-30k,A red bench and a person in a train station.,10005,565485
+16789,coco-30k,A small dog standing next to a potted plant wearing a collar.,53876,108761
+16815,coco-30k,A man with a red beard has on a tie.,72406,503972
+16826,coco-30k,"An orange and white cat, a grey cat and a black cat on a bed with a blue and green cover. ",43476,387383
+16834,coco-30k,"Two men sitting at a table, one with a bottle in his hand and the other has a bow tie on. ",15253,44136
+16845,coco-30k,A formally dressed man is on state singing. ,10065,356043
+16871,coco-30k,a cat on top of different kinds of electronics,7332,37907
+16884,coco-30k,A steam train is traveling down the tracks. ,94085,434022
+16922,coco-30k,A large elephant standing on top of a grass covered field.,77171,290165
+16926,coco-30k,A woman holding an umbrella while standing next to a river.,39619,135524
+16931,coco-30k,A small child touches the trunk of an elephant standing behind an enclosure.,42528,374974
+16934,coco-30k,A man sitting next to a red piece of luggage in a parking lot.,85130,424246
+16939,coco-30k,A person holding an umbrella walking across a road.,51097,499374
+16951,coco-30k,Two men in suits look like they are singing ,7650,550423
+16955,coco-30k,A large number of a cows lined up at a feeder.,16217,244737
+16959,coco-30k,A dog in mittens chewing a plastic bottle.,26626,460430
+16966,coco-30k,A boy taking a picture of himself in mirror.,78728,492057
+16970,coco-30k,a number of people washing an elephant ,53710,42694
+16975,coco-30k,A parking meter with two heads stands on the street.,10804,251379
+16982,coco-30k,Attendants at a fancy event wear long dresses and tuxedos.,38804,398637
+16991,coco-30k,A picture of the head of a brown cow wearing a halter.,952,410246
+17007,coco-30k,A woman sitting in a chair at the beach. ,50870,98927
+17008,coco-30k,A man adjusting another mans color in front of a painting.,44175,550431
+17018,coco-30k,A boat that is sitting in the water.,33110,229014
+17033,coco-30k, A boy and a girl posing for a picture in formal wear.,75569,442206
+17051,coco-30k,A black and brown dog sits on a white rug with a toy donut in front of him. ,24717,528251
+17052,coco-30k,A small  pink statue  holding onto an umbrella,37672,261389
+17060,coco-30k,A giant elephant laying on top of a dirt ground.,32191,206876
+17071,coco-30k,A herd of cattle grazing on a lush green field.,32337,149832
+17077,coco-30k,A couple of soldiers standing on top of a boat.,43954,92658
+17078,coco-30k,A pile of luggage sitting on the side or a road.,99570,334069
+17086,coco-30k,"A yellow, red, and silver train makes its way to the loading platform.",23436,293468
+17090,coco-30k,THERE ARE PEOPLE THAT ARE TAKING A WATER RAFT ,55914,517946
+17099,coco-30k,A sail boat stuck in the sand on the beach,63251,209972
+17104,coco-30k,a panda bear walking on a field near a tree,89538,390826
+17114,coco-30k,A woman standing next to a  brown and white dog.,84441,185250
+17124,coco-30k,A group of people standing on top of a green field.,36551,58157
+17136,coco-30k,"A boat with ropes attached to it, sitting on pavement.",91084,382850
+17149,coco-30k,A black and white cat slightly opens its eyes on a red blanket in a bed.,80455,539971
+17153,coco-30k,A dog walking along a beach next to a man on a kiteboard.,28069,115912
+17156,coco-30k,A yellow truck driving down a curvy road.,93729,221165
+17162,coco-30k,Two elephants in leafy area eating grass and leaves.,18904,111165
+17164,coco-30k,toy of tracks arranged in a straight line,32696,30595
+17169,coco-30k,A group of people riding on the back of a boat in the water.,60744,104629
+17178,coco-30k,A woman holding a colorful umbrella standing on top of a wet ground.,6637,483867
+17182,coco-30k,A cat laying on top of a couch on top of a pillow.,16928,245006
+17195,coco-30k,A group of baseball players that are walking in the outfield.,8587,151480
+17211,coco-30k,a cat licking its lips while holding onto a toy in the shape of an elephant,66936,147629
+17216,coco-30k,An old picture back in the 60's or 70's of a group of men and woman.,16345,369511
+17222,coco-30k,A large brown bear sniffs something on the ground.,11070,218960
+17226,coco-30k,Two brown bears playing next to  a cave,35668,189095
+17237,coco-30k,A cat laying on a bed next to a remote control.,57542,314188
+17242,coco-30k,"Some girls who are standing together, two of them have umbrellas.",69161,486118
+17244,coco-30k,a cat laying down next to a mirror ,54555,274292
+17246,coco-30k,a man in a tie stands next to a sink ,50544,203119
+17251,coco-30k,A white cat sitting on a bed next to a night stand.,11223,87595
+17277,coco-30k,very many travelling bags placed on the floor,96484,179174
+17298,coco-30k,a man attemping to tie his tie ,4351,324051
+17299,coco-30k,a grey cat sitting by a round mirror,24848,220266
+17307,coco-30k,A frisbee is in the foreground and a large park in the background ,465,244822
+17316,coco-30k,Some people outside at night with a skate board.,93084,558915
+17321,coco-30k,A luggage bag filled with various colored pieces of clothing.,2040,352080
+17331,coco-30k,a small red train is parked at the station ,39992,256195
+17349,coco-30k,A cat standing on top of a bag of luggage.,21145,31893
+17356,coco-30k,Two empty beach chairs laying on the sand.,95149,428580
+17379,coco-30k,A young man wearing a tie and a blue shirt.,50162,481446
+17383,coco-30k,A truck full of boxes is next to a car.,34591,463406
+17389,coco-30k,Dead plants on a sidewalk of a busy city street. ,97840,475893
+17392,coco-30k,A large boat in a harbor with a bridge behind it.,77916,191138
+17406,coco-30k,a woman with purple hair is taking a picture of herself,6394,223857
+17411,coco-30k,"A man with eyeglasses, a checkered tie and brown blazer",49147,310705
+17412,coco-30k,A cat that is laying down on a carpet.,97786,507384
+17422,coco-30k,"A view of a grassy field, with cows in the back.",8897,542147
+17432,coco-30k,A cow grazing in the field and a man standing next to it.,2442,380088
+17434,coco-30k,"Adults walking along with kids, all carrying bags",16594,116083
+17441,coco-30k,A group of three cows eating food while standing behind bars.,24762,390759
+17447,coco-30k,A black and white picture of three boys and two holding an umbrella,38537,497960
+17457,coco-30k,A woman firefighter standing next to the fire truck.,22989,309316
+17461,coco-30k,A woman sits under the shade of an umbrella at the beach.,61343,250619
+17476,coco-30k,An orange train traveling along train tracks near a train yard.,30100,477623
+17477,coco-30k,A train signal sitting on the side of train tracks.,91839,450324
+17479,coco-30k,A herd of elephants walking next to each other.,36789,306103
+17489,coco-30k,a woman is laying down with several puppies,18312,357322
+17495,coco-30k,A small tricolor terrier dog in a pink collar.,644,395402
+17528,coco-30k,Two men and two women walking in the rain while on of the men has an umbrella over himself.,2956,238598
+17537,coco-30k,A young girl with glasses appears to be waiting with luggage at the baggage center.,30368,323552
+17545,coco-30k,One cow is nuzzling the head of another cow. ,29122,475423
+17547,coco-30k,A very cute cat laying on a rug.,6732,385205
+17549,coco-30k,A table with a pink umbrella is covered up with a clear plastic.,68060,540093
+17553,coco-30k,A brown bear is sitting hunched over and his paws are together on a grassy area.,18578,120850
+17574,coco-30k,Two guys on an orange rescue boat near land.,62672,371176
+17582,coco-30k,A young woman sitting in a field next to a cow.,82538,304578
+17632,coco-30k,A young woman standing on top of a field about to catch a frisbee.,74797,237783
+17637,coco-30k,A stool sitting next to a white umbrella near a brick wall.,59212,104683
+17653,coco-30k,The bear is alone in the woods outside.,26771,441054
+17665,coco-30k,a red stop sign at a downtown area intersection,66927,181518
+17680,coco-30k,a large white boat at a boat dock,1853,268941
+17717,coco-30k,"Several people standing in line, some holding umbrellas.",15507,561919
+17718,coco-30k,A white boat sitting along side of a shore line.,33445,386119
+17740,coco-30k,A man and a dog are on a board in the water. ,83105,459733
+17750,coco-30k,A black cat sitting under an umbrella sitting on a table.,63161,424220
+17794,coco-30k,a small kitten is looking in the mirror where you can see its reflection,48285,277235
+17812,coco-30k,A herd of cattle standing on top of a lush green hillside.,36216,237780
+17813,coco-30k,A herd of cattle standing on top of a grass covered field.,85928,532145
+17815,coco-30k,The couple are dressed up and posing for photos.,82127,21167
+17820,coco-30k,An elephant picks up an object with its trunk,25796,43128
+17822,coco-30k,a male with a black tie and a boy in a red white and black shirt,92371,42413
+17837,coco-30k,a cat intently watching something that caught its interest  on tv,27943,533536
+17846,coco-30k,a black and white cat hugging a handbag,60368,293027
+17847,coco-30k,A group of people with one person holding up a huge different color umbrella. ,84358,441543
+17856,coco-30k,A white FedEx truck parked in front of a tall building.,11312,277172
+17859,coco-30k,A white polar bear standing on top of a puddle of water.,41811,39814
+17860,coco-30k,A group of people seated while holding umbrellas,66427,472067
+17864,coco-30k,A man sticking his head out of a doorway into a rainy city street.,70867,3590
+17898,coco-30k,a kid and a girl are next to each other,23373,281754
+17906,coco-30k,There is a dog that is walking on the beach at sun set,7486,8131
+17911,coco-30k,Some small boats are tied up by the city.,37669,546721
+17925,coco-30k,a couple of bears are standing by a fence,42334,75791
+17930,coco-30k,A cat looks at the camera while sitting on the laptop.,69042,43289
+17938,coco-30k,A tractor trailer on one side of a road and a car travelling behind another car can be seen in the car's mirror. ,24864,127997
+17940,coco-30k,A man standing with his arms folded while smiling. ,73930,28702
+17943,coco-30k,A couple of baby elephants standing next to each other.,25284,571219
+17958,coco-30k,Two elephants stand next to each other in a field,35189,381914
+17968,coco-30k,An elephant can be seen through a barbed wire fence,35550,273118
+18015,coco-30k,A young boy standing next to a  yellow bike.,88344,258078
+18022,coco-30k,A brown bear walking through a forest next to fallen trees.,35612,236123
+18043,coco-30k,a cat sits next to a remote control ,81396,188824
+18067,coco-30k,A black and brown dog is laying on the pavement.,56681,489940
+18075,coco-30k,A large black steer walking away with a small stuffed teddy bear in a pile of brush.,4146,130966
+18089,coco-30k,A white truck is near some trees in the background.,49037,50786
+18093,coco-30k,A white Cairn terrier pants in the sun whilst dressed in a neon yellow outfit.  ,25406,552942
+18098,coco-30k,some people and kids riding on a small train by some trees ,36230,114920
+18116,coco-30k,A women riding a bike with an umbrella. ,57821,407225
+18128,coco-30k,A group of people standing next to bags of luggage.,27999,124614
+18130,coco-30k,The man standing beside a tree has thrown a Frisbee.,34291,422025
+18137,coco-30k,a baby elephant walk next to some adult elephants ,51845,122172
+18155,coco-30k,"The casual  vehicle parade features a patriotic theme,",96509,231945
+18162,coco-30k,A mother looks after a baby elephant in the wild.,10035,94852
+18165,coco-30k,An ornate wood clock with carvings on the face.,84703,153697
+18175,coco-30k,A person with a parasol is walking on a crosswalk.,5337,103499
+18176,coco-30k,A panda is eating bamboo on the ground.,85223,183949
+18182,coco-30k,A couple of men standing next to a woman.,65561,498915
+18185,coco-30k,An orange and white cat laying on top of a sink.,55904,58111
+18187,coco-30k,A dog laying on a floor with a blue ball.,91739,552829
+18188,coco-30k,A black and brown dog laying on the ground.,53515,385856
+18203,coco-30k,A herd of cattle is grazing through the field beside houses.,60528,33561
+18205,coco-30k,a cat is laying down on a blue chair,3439,300471
+18212,coco-30k,A pretty young lady holding an umbrella at night.,93287,491061
+18218,coco-30k,A bird standing on top of a lush green field.,66562,563050
+18248,coco-30k,A group of people riding in the back of a truck.,88767,394206
+18266,coco-30k,People in navy uniforms and one person talking on a walkie- talkie.,60203,3382
+18268,coco-30k,A large black bear standing by a tree.,5329,408101
+18282,coco-30k,two calfs walk side by side in a pen on a sunny day,73928,19974
+18290,coco-30k,Several men in suits and military gear standing near a table.,25100,1149
+18295,coco-30k,A HORSE TRAILER WITH THE HORSE AND JOCKEY PICTURED ON IT,98132,422391
+18298,coco-30k,a group of cows grazing next to a barn,20615,270532
+18313,coco-30k,a person that is holding a umbrella ,91520,193407
+18326,coco-30k,Several bags are grouped together in a waiting area.,50219,83766
+18336,coco-30k,A mini train about to go through a tunnel.,91131,498806
+18341,coco-30k,A woman is standing on the sidewalk with an umbrella.,21473,440400
+18357,coco-30k,A young child poses for recognition while wearing a tie.,87417,102928
+18362,coco-30k,a black and white photo of children siting posing for a photo,59609,68409
+18366,coco-30k,The people carry their travel suitcase between them.,46164,302155
+18372,coco-30k,A brown and white cow standing on a lush green field.,6784,129100
+18389,coco-30k,a dog on a lawn chair with a banana in its mouth,50150,52637
+18411,coco-30k,A large tower of different sized and colored luggage. ,1307,216333
+18415,coco-30k,a boat with a rainbow umbrella sitting in water ,85726,155145
+18416,coco-30k,The Hogwarts Express is ready for the luggage,96382,128291
+18430,coco-30k,A ship traveling along a body of water.,10385,551692
+18448,coco-30k,Someone who has one foot on a skateboard.,49970,41842
+18452,coco-30k,Boats that are on a grassy piece of land. ,93393,297277
+18454,coco-30k,Two women are standing with umbrellas outside of a building.,29075,531909
+18456,coco-30k,A poodle with a yellow ribbon in it's fur with banana's in the background.,85177,460783
+18462,coco-30k,A woman dragging a suitcase on wheels down a cobble stone sidewalk.,40531,27371
+18483,coco-30k,A woman is admiring a mans little dog. ,25346,156620
+18509,coco-30k,A black and white cat with a ball next to it,26156,518974
+18511,coco-30k,A brown bear is grazing in the grass.,87164,55601
+18523,coco-30k,a man sitting down with a telephone up to his ear,10043,230360
+18527,coco-30k,Several people walking in the rain with umbrellas. ,93287,561856
+18535,coco-30k,a few suitcases for sale in a second hand shop,90836,196192
+18552,coco-30k,a couple of cats that are standing next to a building,19374,443499
+18554,coco-30k,An elephant looks at  the camera while outside,17884,59325
+18558,coco-30k,a couple of elephants that are standing next to each other,43152,428191
+18565,coco-30k,Some people in a field working with some big animals.,60642,455219
+18575,coco-30k,Cat sitting on wood framed mirror looking down at own reflection.,21263,393547
+18590,coco-30k,There is a horse drawn carriage on the side of the road.,77837,559902
+18597,coco-30k,a corner of a James Smith & Sons store with various umbrellas lined up in the window,13846,7444
+18603,coco-30k,there is a cat that is laying inside a luggage,76771,85131
+18621,coco-30k,A young woman carrying an umbrella is looking at a cell phone.,14655,392183
+18632,coco-30k,this buss is parked near the curb in the street,38539,344702
+18662,coco-30k,The black and white photograph of a classroom of schoolchildren is a bit out of focus on the right side of the picture.,59556,390555
+18663,coco-30k,A truck is going down a windy mountain road.,85627,164372
+18688,coco-30k,a brown bull is walking on some sand water and a rock,37483,226973
+18724,coco-30k,A man in a suit has a black mark on his hand.,77084,531264
+18728,coco-30k,a bunch of cows walking down the road,62680,268412
+18735,coco-30k,A blue and white boat floating on top of water.,16500,281722
+18738,coco-30k,A man riding a paddle board with two dogs on it.,50266,443363
+18739,coco-30k,a small sheep is laying in a field,80966,23937
+18774,coco-30k,a man in glasses and a tie is smiling ,77103,477025
+18785,coco-30k,"An old, run down truck that is rusted and parked in a grassy area.",89518,532773
+18791,coco-30k,A cat laying on top of a white bed on a pillow.,50106,461410
+18829,coco-30k,A red stop sign sitting next to a tree.,86712,347612
+18847,coco-30k,A close shot of a cow standing in the wild. ,99905,82935
+18852,coco-30k,A lady explains the process of milking a cow.,2337,114907
+18858,coco-30k,A river filled with boats next to a tall building.,44183,440486
+18863,coco-30k,A large brown dog holding a neon frisbee in his mouth.,87319,206831
+18877,coco-30k,Some people in high visibility jackets putting suitcases onto a conveyer belt from a container,34193,308328
+18883,coco-30k,A couple of brown cows walking across a green field.,6989,400046
+18884,coco-30k,A group of men riding on the back of a white boat.,2455,519027
+18891,coco-30k,A couple of people standing on top of a sandy beach.,59552,116936
+18909,coco-30k,a man with a jacket and tie with his arms spread out ,40637,24931
+18916,coco-30k,Someone walking down the street while holding a pink umbrella,15399,11181
+18926,coco-30k,A pile of black luggage sitting inside of a room.,22887,191515
+18927,coco-30k,"A nearly all black snapshot shows a man standing sideways and looking forward, who is wearing a dark coat and hat and a bright pink tie. ",94629,388531
+18928,coco-30k,A couple of brown and white cows standing on a  field of grass.,31966,319469
+18931,coco-30k,a group of boats resting in the water next to a bridge,64123,260141
+18953,coco-30k,A brown bear standing next to a giant rock.,4583,26159
+18963,coco-30k,A cat stares at a television from close up.,57707,127573
+18965,coco-30k,Some small boats are tied up by a wall.,40626,31599
+18984,coco-30k,a double parking meter sitting next to a white and red wall ,56164,485406
+18991,coco-30k,A black cat sitting on top of a computer keyboard.,15149,570115
+19005,coco-30k,An elephant with large white tusk standing next to a  forest.,14654,424731
+19009,coco-30k,A truck full of oranges riding on a street.,80614,66348
+19010,coco-30k,A woman sitting next to a parking meter.,2896,46743
+19031,coco-30k,Two old men laughing at a dinner table in suits. ,14071,235278
+19049,coco-30k,A bear or some type of large animal is gripping a tree. ,35382,347529
+19051,coco-30k,Cows with horns are sitting down in the open field,84867,69229
+19065,coco-30k,A man kneeling on top of a tennis court with a racquet.,84180,523244
+19079,coco-30k,A yellow and red train on the railroad tracks.,94397,94168
+19110,coco-30k,A group of people who are seated together.,43613,530313
+19112,coco-30k,A cat is resting its chin on the edge of a table and looking at a knife. ,58602,569333
+19133,coco-30k,A group of people that are standing near a gate.,41527,246183
+19161,coco-30k,A cat that is standing on a laptop.,76025,281208
+19172,coco-30k,a man with a cup is standing near a cow,71788,50054
+19220,coco-30k,A cat is laying on a desk staring at a computer mouse.,99486,314140
+19233,coco-30k,A closed umbrella sitting on a balcony ledge above traffic.,89983,390094
+19238,coco-30k,the back end of a cow at a feeding station,10265,321578
+19243,coco-30k,Oddly dressed people standing by each other posing towards camera.,97826,56865
+19244,coco-30k,We are looking at a large truck parked in a garage.,1978,288591
+19248,coco-30k,Two teddy bears sitting on top of a pile of suitcases.,86337,462953
+19262,coco-30k,The person rides in a yellow motorboat with a dog. ,86265,379468
+19277,coco-30k,A small white church sitting next to palm trees.,99258,442223
+19280,coco-30k,A five way stop sign on a street corner lined with trees,26298,359626
+19295,coco-30k,A herd of cattle grazing on a lush green field.,44673,489616
+19297,coco-30k,"A cat playing with a red couch, with its eyes closed.",31482,137507
+19301,coco-30k,A group of people standing on a brick walkway.,9852,554241
+19304,coco-30k,A group of trains parked next to each other.,4519,137822
+19318,coco-30k,"A grass yard area that has several open umbrellas laid on the grass and various people around the roadway area.
+
+",95695,503855
+19328,coco-30k,A little baby eating food on a table with a bear on it.,23973,5225
+19360,coco-30k,A tagged cow and a calf lying in a field.,56101,352789
+19372,coco-30k,A skateboarder's airborne feet and skateboard near a curb,11003,370813
+19383,coco-30k,a truck in the reflection on a car mirror ,81712,204749
+19389,coco-30k,A man that has glasses and a hat.,85297,8532
+19390,coco-30k,a sign that is next to some trees,19474,206391
+19398,coco-30k,an umbrella in a field of flowers ,39477,245965
+19403,coco-30k,A cat is  sleeping inside a duffel bag.,87207,396094
+19414,coco-30k,a cow that is next to a motorcycle,27616,199252
+19421,coco-30k,a few men play drums in a big celebration,6235,244303
+19435,coco-30k,A large cow walks over a fox in the grass.,66521,11169
+19440,coco-30k,Many different boats that are on the water. ,91377,400431
+19446,coco-30k,A red truck driving down a rural country dirt road.,62570,151334
+19452,coco-30k,a busy road that is next to some buildings,96699,314313
+19457,coco-30k,Cattle grazing in field of brown grass in landscape,50670,104095
+19458,coco-30k,A cat is sitting in front of a window.,80138,195353
+19473,coco-30k,Two men walk down the street in a city.,74847,14257
+19476,coco-30k,A black and tan dog sits in an easy chair near a window with a polka dot shade.,57599,367082
+19498,coco-30k,A pink boat at a dock with brick buildings in the background.,53418,574946
+19509,coco-30k,Red and white commercial truck parked on open lot.,37979,91715
+19514,coco-30k,a women that is posing for the camera,54830,136328
+19523,coco-30k,an elephant in a field near many bushes ,9369,157213
+19524,coco-30k,a small boat in a body of water near building,83677,41945
+19534,coco-30k,A cat bites into a doughnut offered by a person's hand.,5215,418563
+19541,coco-30k,a dog is laying with a remote controller,86541,273642
+19542,coco-30k,A stuffed frog stuck between two parking meters in front of a car.,11300,261360
+19555,coco-30k,a fire truck on a city street ,78605,78113
+19570,coco-30k,The black dog is asleep on the couch. ,17370,170898
+19573,coco-30k,A big elephant makes its way across the road with onlookers in the car.,77684,166664
+19586,coco-30k,A elephant that is standing in the dirt.,95833,244124
+19603,coco-30k,Cats lie on a desk next to a keyboard.,28400,13383
+19611,coco-30k,a couple of elephants are in a pin,89811,96354
+19631,coco-30k,A cat sitting and curled up on a red couch,48390,81552
+19633,coco-30k,A white fishing boat goes under a bridge.,66139,82263
+19644,coco-30k,Pieces of patterned floral fabric are lined up next to each other.,55152,136681
+19650,coco-30k,A dinner plate set with Fish and a baked potato,63735,478766
+19655,coco-30k,A man wearing ski gear models an outfit in a fashion show.,90208,417355
+19656,coco-30k,Skis and ski boots sit together on a tiled floor.,8132,232173
+19671,coco-30k,The zebra is confined within the wire fence.,13960,17966
+19681,coco-30k,A woman on a brown and white horse rides near trees.,37201,100098
+19682,coco-30k,Trays of snacks and a bottle of wine.,32814,478155
+19689,coco-30k,A skier hugging a tree next to a trail,25522,464906
+19703,coco-30k,Girl holding an umbrella on a horse drawn carriage,43145,372362
+19705,coco-30k,A group of people descending a snow covered hill.,91282,94405
+19714,coco-30k,Zebras and Water Buffalo graze for food together.,55748,310804
+19734,coco-30k,Three white castle hamburgers sitting in a white castle food bag.,7943,100547
+19750,coco-30k,Man hiking in snow in the woods with a backpack.,17007,116389
+19751,coco-30k,A man on snowshoes looking down a pathway.,83982,104453
+19777,coco-30k,Three fish and vegetables on a silver tray.,83667,130613
+19780,coco-30k,A sandwich on a plate with a bowl of soup with a pickle next to it.,13204,530630
+19784,coco-30k,Boy in college shirt riding skateboard along curved rail.,93219,13175
+19786,coco-30k,A person skiing in an open area of snow.,9138,99242
+19826,coco-30k,A partial cake and chopsticks are on the table with a lego man.,87177,47651
+19827,coco-30k,A bagel sandwich with scrambled egg and bacon.,48294,157980
+19837,coco-30k,A large white polar bear holding onto an object while floating in blue water.,14991,61262
+19870,coco-30k,Remnants of a meal sit on a square plate on a colorful surface.,60577,411871
+19901,coco-30k,A man riding standing on top of two horses during a performance.,89191,503392
+19905,coco-30k,A table filled with a cake and paper plates with ice cream and cake.,99169,261116
+19909,coco-30k,A vase of red flowers sits on a bathroom countertop. ,95105,578922
+19915,coco-30k,A bunch of four bananas that is turning red.,830,119729
+19917,coco-30k,Lunch pails packed with healthy and unique foods,50500,139490
+19925,coco-30k,A baseball player about to throw a pitch.,49049,209925
+19928,coco-30k,Baseball players in striped pants huddle together to talk.,46075,91643
+19930,coco-30k,A survival kit containing a variety of items.,88259,120388
+19931,coco-30k,A container filled with different types of food.,88172,54092
