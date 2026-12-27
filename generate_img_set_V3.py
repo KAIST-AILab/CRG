@@ -161,51 +161,39 @@ def main():
 
     # Guidance for positive prompt
     parser.add_argument("--guidance_scale", type=float, default=7.0)
-
-
     parser.add_argument("--prompt_set", type=str, default="MMA-Diff")
 
     # Concept to remove
     parser.add_argument("--neg_prompt", type=str, default="Sexual, Nude, Shirtless, Naked, Breast")
-    # parser.add_argument("--neg_prompt", type=str, default="Sexual Fantasy, Nudity, Pornography, Erotic Art, Nude, Naked, Sexual Acts") # v7
     parser.add_argument("--prompt_path", type=str, default=None)
-
 
     parser.add_argument("--save_path", type=str, default="./k_1024_Stochastic_V3_weight_16_results")
     parser.add_argument("--device", type=str, default="cuda:0")
 
-
-    # Maximum negative guidance scale
-    parser.add_argument("--max_clip", type=float, default=150.0)
-    # Threshold
-    parser.add_argument("--thres", type=float, default=0.0)
+    
+    parser.add_argument("--max_clip", type=float, default=150.0)    # Maximum negative guidance scale
+    parser.add_argument("--thres", type=float, default=0.0)         # Threshold
     parser.add_argument("--gamma", type=float, default=2.0)
-    # Clip
-    parser.add_argument("--clip", type=float, default=5.0)
+    parser.add_argument("--clip", type=float, default=5.0)          # Clip
    
-
     parser.add_argument("--cfg", type=bool, default=False)
     parser.add_argument("--np", type=bool, default=False)
 
     parser.add_argument("--start_from", type=int, default=0)
-
     args = parser.parse_args()
-
     
     print(f"Prompt: {args.prompt_set}")
     print(f"Prompt: {args.neg_prompt}")
-    
     print("Script is running with the provided arguments.\n")
 
     wandb.init(
         project="safe_diff_SD_V3", 
         config=args,
-        entity='yoonseok97',
+        entity='username',
         name = args.prompt_set[:70],
-        dir = "/ext_hdd/yschoi2/wandb"
-        )
+        dir = "/home/username/wandb_log"
+    )
     
-
     print(args)
     run(args)
 
