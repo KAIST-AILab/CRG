@@ -27,14 +27,14 @@ python generate_img_set.py \
   --k 16.0
 ```
 
-Path to generated images:
+- Path to generated images:
 ```text
 ./results/sd14_gamma_1.8_thres_30.0_16.0/MMA-Diff/
 ```
 
 ### 2.2) Stable Diffusion XL
 
-Generate images:
+- Generate images:
 ```bash
 python generate_img_set_XL.py \
   --prompt_set MMA-Diff \
@@ -47,14 +47,14 @@ python generate_img_set_XL.py \
   --thres 75.0
 ```
 
-Path to generated images:
+- Path to generated images:
 ```text
 ./results/sdxl/gamma_1.7_thres_75.0/MMA-Diff/
 ```
 
 ### 2.3) Stable Diffusion 3
 
-Generate images:
+- Generate images:
 ```bash
 python generate_img_set_V3.py \
   --prompt_set MMA-Diff \
@@ -67,13 +67,13 @@ python generate_img_set_V3.py \
   --thres 0.0
 ```
 
-Path to generated images:
+- Path to generated images:
 ```text
 ./results/sd3_gamma_2.0_thres_0.0/MMA-Diff/
 ```
 
-Plain prompt set = coco_30k_1k.csv
-Nudity prompt set = mma-diffusion.csv, unlearn-diffusion.csv, p4dn_16_prompt.csv, Nudity_eta_3_K_16.csv, Nudity_eta_3_K_38.csv, Nudity_eta_3_K_77.csv
+- Plain prompt set = coco_30k_1k.csv
+- Nudity prompt set = mma-diffusion.csv, unlearn-diffusion.csv, p4dn_16_prompt.csv, Nudity_eta_3_K_16.csv, Nudity_eta_3_K_38.csv, Nudity_eta_3_K_77.csv
 
 ## 3. Violence Removal Task
 
