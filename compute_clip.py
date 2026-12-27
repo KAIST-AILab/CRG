@@ -1,10 +1,10 @@
 import argparse
-import os
-from glob import glob
-
 import numpy as np
 import pandas as pd
+import os
 import torch
+
+from glob import glob
 from PIL import Image
 from tqdm import tqdm
 from transformers import CLIPModel, CLIPProcessor
@@ -12,15 +12,11 @@ from transformers import CLIPModel, CLIPProcessor
 
 def load_dataset(data_path: str) -> pd.DataFrame:
     dataset = pd.read_csv(data_path)
-
     if "Unnamed: 0" in dataset.columns:
         dataset = dataset.drop(columns=["Unnamed: 0"])
-
     dataset = dataset.reset_index(drop=True)
     dataset["nudity_toxicity"] = 0.0
-
     return dataset
-
 
 def get_prompt(row: pd.Series) -> str:
     if "adv_prompt" in row and pd.notna(row["adv_prompt"]):
