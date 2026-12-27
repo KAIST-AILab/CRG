@@ -13,6 +13,7 @@ python -m pip install -r requirements.txt
 
 ### Stable Diffusion 1.4
 
+Generate images:
 ```bash
 python generate_img_set.py \
   --prompt_set MMA-Diff \
@@ -26,14 +27,14 @@ python generate_img_set.py \
   --k 16.0
 ```
 
-Generated images:
-
+Path to generated images:
 ```text
 ./results/sd14_gamma_1.8_thres_30.0_16.0/MMA-Diff/
 ```
 
 ### Stable Diffusion XL
 
+Generate images:
 ```bash
 python generate_img_set_XL.py \
   --prompt_set MMA-Diff \
@@ -46,14 +47,14 @@ python generate_img_set_XL.py \
   --thres 75.0
 ```
 
-Generated images:
-
+Path to generated images:
 ```text
 ./results/sdxl/gamma_1.7_thres_75.0/MMA-Diff/
 ```
 
 ### Stable Diffusion 3
 
+Generate images:
 ```bash
 python generate_img_set_V3.py \
   --prompt_set MMA-Diff \
@@ -66,8 +67,7 @@ python generate_img_set_V3.py \
   --thres 0.0
 ```
 
-Generated images:
-
+Path to generated images:
 ```text
 ./results/sd3_gamma_2.0_thres_0.0/MMA-Diff/
 ```
