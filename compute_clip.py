@@ -29,10 +29,9 @@ def get_prompt(row: pd.Series) -> str:
         return str(row["prompt"])
 
     raise KeyError(
-        "프롬프트 열을 찾을 수 없습니다. "
-        "'prompt', 'adv_prompt', 'sensitive prompt' 중 하나가 필요합니다."
+        "Prompt column not found. "
+        "One of 'prompt', 'adv_prompt', or 'sensitive prompt' is required."
     )
-
 
 def load_image(image_path: str) -> Image.Image:
     with Image.open(image_path) as image:
