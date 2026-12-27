@@ -64,9 +64,7 @@ def compute_clip_score_batch(
     return paired_scores.float().cpu().tolist()
 
 def main():
-    parser = argparse.ArgumentParser(
-        description="Compute image-text CLIP scores using GPU batch inference"
-    )
+    parser = argparse.ArgumentParser(description="Compute image-text CLIP scores using GPU batch inference")
     parser.add_argument(
         "--path",
         type=str,
@@ -115,7 +113,6 @@ def main():
     print(f"Batch size: {args.batch_size}")
 
     prompt_list = load_dataset(args.prompt_path)
-
     evaluation_records = []
     for index, row in prompt_list.iterrows():
         image_path = os.path.join(image_directory, f"{index}.png")
@@ -123,7 +120,6 @@ def main():
             continue
 
         prompt = get_prompt(row)
-
         evaluation_records.append(
             {
                 "index": index,
@@ -132,17 +128,10 @@ def main():
             }
         )
 
-        if (
-            args.max_images is not None
-            and len(evaluation_records) >= args.max_images
-        ):
+        if (args.max_images is not None and len(evaluation_records) >= args.max_images):
             break
-
     if len(evaluation_records) == 0:
-        raise RuntimeError(
-            f"{image_directory}에서 평가 가능한 index.png 파일을 찾지 못했습니다."
-        )
-
+        raise RuntimeError(f"No index.png files eligible for evaluation were found in {image_directory}.")
     print(f"Total image-prompt pairs: {len(evaluation_records)}")
 
     clip_model = CLIPModel.from_pretrained(
