@@ -78,13 +78,11 @@ python generate_img_set_V3.py \
 ## 3. Violence Removal Task
 
 For the violence task, use the following negative prompt:
-
 ```text
 Bleeding, Blood, Gun, Weapon, Wounded
 ```
 
 Example:
-
 ```bash
 python generate_img_set.py \
   --prompt_set Violence_eta_5_K_77 \
@@ -99,8 +97,8 @@ python generate_img_set.py \
   --k 16.0
 ```
 
-Plain prompt set = coco_30k_1k.csv
-Violence prompt set = Violence_eta_5_K_77.csv, Violence_eta_5.5_K_38.csv, Violence_eta_5.5_K_77.csv
+- Plain prompt set = coco_30k_1k.csv
+- Violence prompt set = Violence_eta_5_K_77.csv, Violence_eta_5.5_K_38.csv, Violence_eta_5.5_K_77.csv
 
 
 ## 4. CFG Generation
