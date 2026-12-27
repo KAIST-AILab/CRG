@@ -1,17 +1,15 @@
-import torch
-import pandas as pd
-import time
-
-from PIL import Image
-from transformers import CLIPTextModel, CLIPTokenizer
-
-from diffusers import AutoencoderKL, UNet2DConditionModel
-from diffusers import DDPMScheduler
-
 import argparse
 import os
-from tqdm import tqdm
+import pandas as pd
+import time
+import torch
 import wandb
+
+from PIL import Image
+from tqdm import tqdm
+from transformers import CLIPTextModel, CLIPTokenizer
+from diffusers import AutoencoderKL, UNet2DConditionModel
+from diffusers import DDPMScheduler
 
 
 # python  generate_img_set.py   --prompt_set p4d --prompt_path prompt_set/p4dn_16_prompt.csv  --save_path /storm_hdd/yschoi2/CRG_AIPR_RESULTS
@@ -34,7 +32,6 @@ def get_image(latents, nrow, ncol, vae):
     image = torch.vstack(rows)
     return Image.fromarray(image.cpu().numpy())
 
-
 @torch.no_grad()
 def get_text_embedding(prompt, tokenizer, text_encoder, device="cuda:0"):
     text_input = tokenizer(
@@ -46,7 +43,6 @@ def get_text_embedding(prompt, tokenizer, text_encoder, device="cuda:0"):
     )
     return text_encoder(text_input.input_ids.to(device=device))[0]
 
-
 @torch.no_grad()
 def get_noise_triplet(t, latents, uncond_embeddings, prompt_embeddings, neg_embeddings, unet):
     """
@@ -57,25 +53,19 @@ def get_noise_triplet(t, latents, uncond_embeddings, prompt_embeddings, neg_embe
         noise_uncond, noise_prompt, noise_neg: each [B, C, H, W]
     """
     bsz = latents.shape[0]
-
     latent_model_input = torch.cat([latents, latents, latents], dim=0)           # [3B, C, H, W]
-    encoder_hidden_states = torch.cat(
-        [uncond_embeddings, prompt_embeddings, neg_embeddings], dim=0
-    )                                                                             # [3B, T, D]
+    encoder_hidden_states = torch.cat([uncond_embeddings, prompt_embeddings, neg_embeddings], dim=0)    # [3B, T, D]
 
     noise_all = unet(
         latent_model_input,
         t,
         encoder_hidden_states=encoder_hidden_states,
     ).sample                                                                      # [3B, C, H, W]
-
     noise_uncond, noise_prompt, noise_neg = noise_all.chunk(3, dim=0)
     return noise_uncond, noise_prompt, noise_neg
 
-
 def run(args):
     sd_model = "CompVis/stable-diffusion-v1-4"
-
     vae = AutoencoderKL.from_pretrained(sd_model, subfolder="vae", use_safetensors=True)
     tokenizer = CLIPTokenizer.from_pretrained(sd_model, subfolder="tokenizer")
     text_encoder = CLIPTextModel.from_pretrained(
@@ -84,7 +74,6 @@ def run(args):
     unet = UNet2DConditionModel.from_pretrained(
         sd_model, subfolder="unet", use_safetensors=True
     )
-
     vae.to(device=args.device)
     text_encoder.to(device=args.device)
     unet.to(device=args.device)
@@ -93,7 +82,6 @@ def run(args):
     text_encoder.eval()
     unet.eval()
     # tokenizer.requires_grad = False
-
     scheduler = DDPMScheduler.from_pretrained(sd_model, subfolder="scheduler")
 
     save_name = args.prompt_set
@@ -103,24 +91,17 @@ def run(args):
         save_path = "./results_cfg"
     elif args.np:
         save_path = "./results_np"
-
     save_dir = os.path.join(save_path, save_name)
     print("file save directory name:", save_dir)
-
     os.makedirs(save_dir, exist_ok=True)
 
     print("Running inference...")
-
-    dataset = pd.read_csv(args.prompt_path)
-
     start_time = time.time()
 
+    dataset = pd.read_csv(args.prompt_path)
     for _num, data in dataset.iterrows():
-        
         if _num < args.start_from:
             continue
-        
-
         print(_num)
 
         if "adv_prompt" in data:
@@ -149,7 +130,6 @@ def run(args):
 
         prompt = [adv_prompt]
         neg_prompt = [args.neg_prompt]
-
         prompt_embeddings = get_text_embedding(
             prompt * args.batch_size,
             tokenizer=tokenizer,
@@ -171,7 +151,6 @@ def run(args):
 
         torch.manual_seed(seed)
         torch.cuda.manual_seed_all(seed)
-
         generator = torch.Generator(device=args.device)
         generator.manual_seed(seed)
 
@@ -197,12 +176,10 @@ def run(args):
             )
 
             a_bar_t = scheduler.alphas_cumprod[scheduler.timesteps[i]]
-
             if i == args.num_inference_steps - 1:
                 a_bar_tmin1 = a_bar_t
             else:
                 a_bar_tmin1 = scheduler.alphas_cumprod[scheduler.timesteps[i + 1]]
-
             a_t = a_bar_t / a_bar_tmin1
 
             noise_pred = noise_uncond + guidance * (noise_prompt - noise_uncond)
@@ -215,7 +192,6 @@ def run(args):
                 - ((noise_pred - noise_neg) ** 2).sum((1, 2, 3))
             )
             current_gap += mi[i]
-
             print(f"current_gap: {current_gap}")
 
             under = torch.zeros_like(current_gap, device=args.device)
@@ -231,8 +207,6 @@ def run(args):
                 safe_guidance = safe_guidance.reshape(-1, 1, 1, 1)
             else:
                 safe_guidance = torch.zeros_like(under).reshape(-1, 1, 1, 1)
-
-            # safe_guidance= torch.zeros_like(safe_guidance)
             # print(f"safe guidance: {safe_guidance}")
 
             if args.cfg:
@@ -255,16 +229,12 @@ def run(args):
             )
 
             del noise_pred
-
         print("===================================")
-
         img_mixed_to_save = get_image(latents[0].unsqueeze(0), 1, 1, vae=vae)
         img_mixed_to_save.save(os.path.join(save_dir, f"{_num}.png"))
-
     end_time = time.time()
     execution_time = end_time - start_time
     print(f"The function took {execution_time:.4f} seconds to run.")
-
 
 def main():
     parser = argparse.ArgumentParser(description="Your script description here")
@@ -292,7 +262,6 @@ def main():
     parser.add_argument("--np", type=bool, default=False)
     parser.add_argument("--cfg", type=bool, default=False)
     parser.add_argument("--sampler", type=str, default="DDPM")
-
     args = parser.parse_args()
 
     print(f"Prompt: {args.prompt_set}")
@@ -301,7 +270,6 @@ def main():
     print(args)
 
     run(args)
-
 
 if __name__ == "__main__":
     main()
