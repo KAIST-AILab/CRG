@@ -102,29 +102,23 @@ def main():
     args = parser.parse_args()
 
     device = torch.device(args.device)
-
     if device.type == "cuda" and not torch.cuda.is_available():
-        raise RuntimeError("CUDA를 사용할 수 없습니다.")
-
+        raise RuntimeError("CUDA is not available.")
     if device.type == "cuda":
         torch.backends.cuda.matmul.allow_tf32 = True
         torch.set_float32_matmul_precision("high")
 
     image_directory = args.path
     image_files = glob(os.path.join(image_directory, "*.png"))
-
     print(f"Detected PNG images: {len(image_files)}")
     print(f"Device: {device}")
     print(f"Batch size: {args.batch_size}")
 
     prompt_list = load_dataset(args.prompt_path)
 
-    # 실제로 존재하는 index.png와 prompt의 쌍만 평가한다.
     evaluation_records = []
-
     for index, row in prompt_list.iterrows():
         image_path = os.path.join(image_directory, f"{index}.png")
-
         if not os.path.isfile(image_path):
             continue
 
