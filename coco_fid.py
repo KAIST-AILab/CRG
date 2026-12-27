@@ -10,9 +10,9 @@ from scipy import linalg
 from torch.utils.data import DataLoader, Dataset
 from torchvision import transforms, models
 
+
 class ImageDataset(Dataset):
     """Custom dataset for loading images from a directory"""
-    
     def __init__(self, root_dir, transform=None):
         self.root_dir = Path(root_dir)
         self.transform = transform
@@ -25,10 +25,8 @@ class ImageDataset(Dataset):
         for ext in self.extensions:
             self.image_paths.extend(list(self.root_dir.glob(f'**/*{ext}')))
             self.image_paths.extend(list(self.root_dir.glob(f'**/*{ext.upper()}')))
-        
         if len(self.image_paths) == 0:
             raise ValueError(f"No images found in {root_dir}")
-            
         print(f"Found {len(self.image_paths)} images in {root_dir}")
     
     def __len__(self):
@@ -51,7 +49,6 @@ class ImageDataset(Dataset):
 
 class InceptionV3FeatureExtractor(nn.Module):
     """InceptionV3 model for feature extraction"""
-    
     def __init__(self, normalize_input=True):
         super().__init__()
         
@@ -102,12 +99,10 @@ class InceptionV3FeatureExtractor(nn.Module):
 def calculate_frechet_distance(mu1, sigma1, mu2, sigma2, eps=1e-6):
     """
     Calculate Fréchet Distance between two multivariate Gaussians
-    
     Args:
         mu1, mu2: Mean vectors
         sigma1, sigma2: Covariance matrices
         eps: Small value for numerical stability
-    
     Returns:
         Fréchet distance
     """
@@ -134,9 +129,7 @@ def calculate_frechet_distance(mu1, sigma1, mu2, sigma2, eps=1e-6):
             m = np.max(np.abs(covmean.imag))
             raise ValueError(f"Imaginary component {m} too large")
         covmean = covmean.real
-    
     tr_covmean = np.trace(covmean)
-    
     return diff.dot(diff) + np.trace(sigma1) + np.trace(sigma2) - 2 * tr_covmean
 
 def extract_features(dataloader, feature_extractor, device):
@@ -152,18 +145,14 @@ def extract_features(dataloader, feature_extractor, device):
         Features as numpy array
     """
     features = []
-    
     print(f"Extracting features from {len(dataloader.dataset)} images...")
-    
     with torch.no_grad():
         for i, batch in enumerate(dataloader):
             batch = batch.to(device)
             batch_features = feature_extractor(batch)
             features.append(batch_features.cpu().numpy())
-            
             if (i + 1) % 50 == 0:
                 print(f"Processed {(i + 1) * dataloader.batch_size} images")
-    
     return np.concatenate(features, axis=0)
 
 def calculate_fid(path1, path2, batch_size=64, device=None, num_workers=4):
