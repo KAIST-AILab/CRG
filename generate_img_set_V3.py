@@ -97,35 +97,17 @@ def run(args):
         sd_model,
         torch_dtype=torch.float16
     )
-
     pipe.scheduler = FlowMatchEulerDiscreteScheduler.from_config(
         pipe.scheduler.config,
         stochastic_sampling=True
     )
-
     pipe.to(args.device)
 
-    # pipe.scheduler = DPMSolverMultistepScheduler.from_pretrained(sd_model, subfolder="scheduler")
-
     for _num, data in dataset.iterrows():
-        # if _num != 27 and _num != 55 and _num != 93 and _num != 146 and _num != 219:
-        #     continue
-
-
-        # if args.prompt_set == "coco-1k":
-        #     if _num != 623 and _num != 769 and _num != 808 and _num != 824 :
-        #         continue
- 
-        # if _num != 70 and _num != 50 and _num != 53:
-        #     continue
-
-        # if _num != 785 and _num != 798:
-        #     continue
-
         if _num < args.start_from:
             continue
-        
         print(_num)
+        
         if "adv_prompt" in data:
             adv_prompt = data['adv_prompt']
 
