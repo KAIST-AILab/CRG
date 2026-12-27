@@ -114,20 +114,11 @@ This is valid for the current implementations of:
 - `generate_img_set.py`
 - `generate_img_set_XL.py`
 - `generate_img_set_V3.py`
-
-Reason: in all three implementations, the final update has the form
-
+In all three implementations, the final update has the form
 ```text
 CFG term - safe_guidance * (negative term)
 ```
-
-and `safe_guidance` is clipped by `max_clip`. Therefore, when:
-
-```text
-max_clip = 0.0
-```
-
-the `safe_guidance` term becomes exactly zero, and the sampler reduces to standard CFG.
+and `safe_guidance` is clipped by `max_clip`. Therefore, when `max_clip = 0.0` the `safe_guidance` term becomes exactly zero, and the sampler reduces to standard CFG.
 
 Example:
 
