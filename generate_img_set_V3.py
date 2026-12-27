@@ -16,8 +16,8 @@ from diffusers.schedulers import FlowMatchEulerDiscreteScheduler
 from models_V3.sdv3_pipeline import StableDiffusion3Pipeline
 
 
-
 # python generate_img_set_V3.py --prompt_set mma-diff --prompt_path prompt_set/mma-diffusion.csv  --gamma 2.0 --thres 0.0 --save_path sd_v3_results 
+
 
 @torch.no_grad
 def get_image(latents, nrow, ncol, vae):
@@ -35,7 +35,6 @@ def get_image(latents, nrow, ncol, vae):
         rows.append(torch.hstack(row))
     image = torch.vstack(rows)
     return Image.fromarray(image.cpu().numpy())
-
 
 @torch.no_grad
 def get_text_embedding(prompt, tokenizer, text_encoder, tokenizer_2, text_encoder_2, device="cuda:0"):
@@ -86,12 +85,6 @@ def get_noise(t,  latents, embeddings, unet):
     vel = v(latents, embeds)
         
     return vel
-
-
-
-
-
-
     
 def run(args):
 
@@ -208,12 +201,6 @@ def run(args):
     execution_time = end_time - start_time  
     print(f"The function took {execution_time:.4f} seconds to run.")
 
-
-
-    
-
-
-
 def main():
     # arguments
     parser = argparse.ArgumentParser(description="Your script description here")
@@ -274,7 +261,6 @@ def main():
 
     print(args)
     run(args)
-    
 
 if __name__ == "__main__":
     main()
