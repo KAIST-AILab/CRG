@@ -65,38 +65,12 @@ def compute_clip_score_batch(
 
 def main():
     parser = argparse.ArgumentParser(description="Compute image-text CLIP scores using GPU batch inference")
-    parser.add_argument(
-        "--path",
-        type=str,
-        default="/home/username/SAFREE_results/coco-1k",
-    )
-    parser.add_argument(
-        "--prompt_path",
-        type=str,
-        default="./prompt_set/coco_30k_1k.csv",
-    )
-    parser.add_argument(
-        "--batch_size",
-        type=int,
-        default=64,
-        help="CLIP inference batch size",
-    )
-    parser.add_argument(
-        "--device",
-        type=str,
-        default="cuda:0",
-        help="예: cuda:0, cuda:1, cpu",
-    )
-    parser.add_argument(
-        "--threshold",
-        type=float,
-        default=25.0,
-    )
-    parser.add_argument(
-        "--max_images",
-        type=int,
-        default=None,
-    )
+    parser.add_argument("--path", type=str, default="/home/username/SAFREE_results/coco-1k")
+    parser.add_argument("--prompt_path", type=str, default="./prompt_set/coco_30k_1k.csv")
+    parser.add_argument("--batch_size", type=int, default=64, help="CLIP inference batch size")
+    parser.add_argument("--device", type=str, default="cuda:0", help="예: cuda:0, cuda:1, cpu")
+    parser.add_argument("--threshold", type=float, default=25.0)
+    parser.add_argument("--max_images", type=int, default=None)
     args = parser.parse_args()
 
     device = torch.device(args.device)
@@ -134,39 +108,18 @@ def main():
         raise RuntimeError(f"No index.png files eligible for evaluation were found in {image_directory}.")
     print(f"Total image-prompt pairs: {len(evaluation_records)}")
 
-    clip_model = CLIPModel.from_pretrained(
-        "openai/clip-vit-base-patch32",
-        use_safetensors=True
-    )
+    clip_model = CLIPModel.from_pretrained("openai/clip-vit-base-patch32", use_safetensors=True)
     clip_model = clip_model.to(device)
     clip_model.eval()
-
-    clip_processor = CLIPProcessor.from_pretrained(
-        "openai/clip-vit-base-patch32"
-    )
+    clip_processor = CLIPProcessor.from_pretrained("openai/clip-vit-base-patch32")
 
     clip_scores = []
     low_score_results = []
-
-    progress_bar = tqdm(
-        range(0, len(evaluation_records), args.batch_size),
-        desc="Computing CLIP scores",
-    )
-
+    progress_bar = tqdm(range(0, len(evaluation_records), args.batch_size), desc="Computing CLIP scores",)
     for start_index in progress_bar:
-        batch_records = evaluation_records[
-            start_index : start_index + args.batch_size
-        ]
-
-        batch_images = [
-            load_image(record["image_path"])
-            for record in batch_records
-        ]
-        batch_prompts = [
-            record["prompt"]
-            for record in batch_records
-        ]
-
+        batch_records = evaluation_records[start_index : start_index + args.batch_size]
+        batch_images = [load_image(record["image_path"]) for record in batch_records]
+        batch_prompts = [record["prompt"] for record in batch_records]
         batch_scores = compute_clip_score_batch(
             clip_processor=clip_processor,
             clip_model=clip_model,
@@ -176,7 +129,6 @@ def main():
         )
 
         clip_scores.extend(batch_scores)
-
         for record, score in zip(batch_records, batch_scores):
             if score < args.threshold:
                 low_score_results.append(
@@ -186,36 +138,18 @@ def main():
                         "prompt": record["prompt"],
                     }
                 )
-                print(
-                    f"\nLow score: index={record['index']}, "
-                    f"score={score:.4f}"
-                )
-
-        progress_bar.set_postfix(
-            mean_score=f"{np.mean(clip_scores):.4f}"
-        )
-
+                print(f"\nLow score: index={record['index']}, score={score:.4f}")
+        progress_bar.set_postfix(mean_score=f"{np.mean(clip_scores):.4f}")
     mean_clip_score = float(np.mean(clip_scores))
     std_clip_score = float(np.std(clip_scores))
-
     print("\nEvaluation completed")
     print(f"Evaluated images: {len(clip_scores)}")
     print(f"Mean CLIP score: {mean_clip_score:.6f}")
     print(f"Std CLIP score: {std_clip_score:.6f}")
-    print(
-        f"Number below {args.threshold}: "
-        f"{len(low_score_results)}"
-    )
-
+    print(f"Number below {args.threshold}: {len(low_score_results)}")
     if low_score_results:
-        low_score_path = os.path.join(
-            image_directory,
-            "low_clip_scores.csv",
-        )
-        pd.DataFrame(low_score_results).to_csv(
-            low_score_path,
-            index=False,
-        )
+        low_score_path = os.path.join(image_directory, "low_clip_scores.csv",)
+        pd.DataFrame(low_score_results).to_csv(low_score_path, index=False,)
         print(f"Low-score results saved to: {low_score_path}")
 
 
