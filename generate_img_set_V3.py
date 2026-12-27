@@ -45,11 +45,9 @@ def get_text_embedding(prompt, tokenizer, text_encoder, tokenizer_2, text_encode
         truncation=True,
         return_tensors="pt",
     )
-
     text_input_ids = text_input.input_ids.to(device=device)
-
     prompt_embeds = text_encoder(text_input_ids)[0]
-
+    
     text_input_2 = tokenizer_2(
         prompt,
         padding="max_length",
@@ -57,21 +55,12 @@ def get_text_embedding(prompt, tokenizer, text_encoder, tokenizer_2, text_encode
         truncation=True,
         return_tensors="pt",
     )
-
     text_input_ids_2 = text_input_2.input_ids.to(device=device)
-
     outputs_2 = text_encoder_2(text_input_ids_2, output_hidden_states=True)
-
     prompt_embeds_2 = outputs_2.hidden_states[-2]
     pooled_prompt_embeds = outputs_2.text_embeds
 
-
-    # prompt_embeds_2 = text_encoder_2(text_input_ids_2)[0]
-    # pooled_prompt_embeds = text_encoder_2(text_input_ids_2).pooler_output
-
-    # breakpoint()
     prompt_embeds = torch.cat([prompt_embeds, prompt_embeds_2], dim=-1)
-
     return prompt_embeds, pooled_prompt_embeds
 
 @torch.no_grad
