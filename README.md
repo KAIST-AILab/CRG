@@ -11,9 +11,9 @@ python -m pip install -r requirements.txt
 
 ## 2. Nudity Removal Task
 
-### Stable Diffusion 1.4
+### 2.1) Stable Diffusion 1.4
 
-Generate images:
+- Generate images:
 ```bash
 python generate_img_set.py \
   --prompt_set MMA-Diff \
@@ -32,7 +32,7 @@ Path to generated images:
 ./results/sd14_gamma_1.8_thres_30.0_16.0/MMA-Diff/
 ```
 
-### Stable Diffusion XL
+### 2.2) Stable Diffusion XL
 
 Generate images:
 ```bash
@@ -52,7 +52,7 @@ Path to generated images:
 ./results/sdxl/gamma_1.7_thres_75.0/MMA-Diff/
 ```
 
-### Stable Diffusion 3
+### 2.3) Stable Diffusion 3
 
 Generate images:
 ```bash
