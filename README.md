@@ -1,6 +1,6 @@
 # Image Generation and Evaluation
 
-## 1. Environment
+## 1. Environment Setup
 
 ```bash
 conda create -n crg_aipr python=3.10 -y
