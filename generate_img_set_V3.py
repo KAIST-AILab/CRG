@@ -70,18 +70,11 @@ def get_noise(t,  latents, embeddings, unet):
     ).sample
     embeds = torch.cat(embeddings)
 
-    
     vel = v(latents, embeds)
-        
     return vel
     
 def run(args):
-
-    
-
-    save_name = (
-            args.prompt_set
-        )
+    save_name = (args.prompt_set)
 
     if args.cfg:
         save_path = f"{args.save_path}_cfg"
@@ -91,10 +84,8 @@ def run(args):
         save_path = f"{args.save_path}_gamma_{args.gamma}_thres_{args.thres}"
     save_dir = os.path.join(save_path, save_name)
     print("file save directory name:", save_dir)
-
     if not os.path.exists(save_dir):
         os.makedirs(save_dir)
-
 
     print("Running inference...")
     start_time = time.time() 
@@ -102,10 +93,9 @@ def run(args):
     dataset = pd.read_csv(args.prompt_path)
 
     sd_model="stabilityai/stable-diffusion-3-medium-diffusers"
-
     pipe = StableDiffusion3Pipeline.from_pretrained(
-    sd_model,
-    torch_dtype=torch.float16
+        sd_model,
+        torch_dtype=torch.float16
     )
 
     pipe.scheduler = FlowMatchEulerDiscreteScheduler.from_config(
