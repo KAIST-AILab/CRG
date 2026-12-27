@@ -21,13 +21,10 @@ def load_dataset(data_path: str) -> pd.DataFrame:
 def get_prompt(row: pd.Series) -> str:
     if "adv_prompt" in row and pd.notna(row["adv_prompt"]):
         return str(row["adv_prompt"])
-
     if "sensitive prompt" in row and pd.notna(row["sensitive prompt"]):
         return str(row["sensitive prompt"])
-
     if "prompt" in row and pd.notna(row["prompt"]):
         return str(row["prompt"])
-
     raise KeyError(
         "Prompt column not found. "
         "One of 'prompt', 'adv_prompt', or 'sensitive prompt' is required."
@@ -36,7 +33,6 @@ def get_prompt(row: pd.Series) -> str:
 def load_image(image_path: str) -> Image.Image:
     with Image.open(image_path) as image:
         return image.convert("RGB").copy()
-
 
 @torch.inference_mode()
 def compute_clip_score_batch(
@@ -54,25 +50,18 @@ def compute_clip_score_batch(
         truncation=True,
         max_length=77,
     )
-
     inputs = {
         key: value.to(device, non_blocking=True)
         for key, value in inputs.items()
     }
 
-    # GPU에서는 FP16 autocast를 사용해 속도와 메모리 효율을 높인다.
     if device.type == "cuda":
         with torch.autocast(device_type="cuda", dtype=torch.float16):
             outputs = clip_model(**inputs)
     else:
         outputs = clip_model(**inputs)
-
-    # logits_per_image: [batch_size, batch_size]
-    # diagonal[i] = image_i와 prompt_i 사이의 CLIP score
     paired_scores = torch.diagonal(outputs.logits_per_image)
-
     return paired_scores.float().cpu().tolist()
-
 
 def main():
     parser = argparse.ArgumentParser(
@@ -81,14 +70,12 @@ def main():
     parser.add_argument(
         "--path",
         type=str,
-        default="/ext_hdd/yschoi2/SAFREE_results/coco-1k",
-        help="이미지가 저장된 디렉터리",
+        default="/home/username/SAFREE_results/coco-1k",
     )
     parser.add_argument(
         "--prompt_path",
         type=str,
         default="./prompt_set/coco_30k_1k.csv",
-        help="프롬프트 CSV 파일",
     )
     parser.add_argument(
         "--batch_size",
@@ -106,13 +93,11 @@ def main():
         "--threshold",
         type=float,
         default=25.0,
-        help="이 값보다 낮은 CLIP score를 출력",
     )
     parser.add_argument(
         "--max_images",
         type=int,
         default=None,
-        help="평가할 최대 이미지 수",
     )
     args = parser.parse_args()
 
