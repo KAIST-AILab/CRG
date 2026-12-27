@@ -158,18 +158,15 @@ def extract_features(dataloader, feature_extractor, device):
 def calculate_fid(path1, path2, batch_size=64, device=None, num_workers=4):
     """
     Calculate FID score between two image datasets
-    
     Args:
         path1: Path to first image dataset
         path2: Path to second image dataset
         batch_size: Batch size for processing
         device: Computing device (None for auto-detect)
         num_workers: Number of workers for data loading
-    
     Returns:
         FID score
     """
-    
     # Setup device
     if device is None:
         device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
@@ -186,10 +183,8 @@ def calculate_fid(path1, path2, batch_size=64, device=None, num_workers=4):
     dataset2 = ImageDataset(path2, transform=transform)
     
     # Create data loaders
-    dataloader1 = DataLoader(dataset1, batch_size=batch_size, 
-                           shuffle=False, num_workers=num_workers)
-    dataloader2 = DataLoader(dataset2, batch_size=batch_size, 
-                           shuffle=False, num_workers=num_workers)
+    dataloader1 = DataLoader(dataset1, batch_size=batch_size, shuffle=False, num_workers=num_workers)
+    dataloader2 = DataLoader(dataset2, batch_size=batch_size, shuffle=False, num_workers=num_workers)
     
     # Initialize feature extractor
     feature_extractor = InceptionV3FeatureExtractor().to(device)
@@ -197,10 +192,8 @@ def calculate_fid(path1, path2, batch_size=64, device=None, num_workers=4):
     # Extract features
     print("Extracting features from dataset 1...")
     features1 = extract_features(dataloader1, feature_extractor, device)
-    
     print("Extracting features from dataset 2...")
     features2 = extract_features(dataloader2, feature_extractor, device)
-    
     print(f"Features shape - Dataset 1: {features1.shape}, Dataset 2: {features2.shape}")
     
     # Calculate statistics
@@ -209,7 +202,6 @@ def calculate_fid(path1, path2, batch_size=64, device=None, num_workers=4):
     
     # Calculate FID
     fid_score = calculate_frechet_distance(mu1, sigma1, mu2, sigma2)
-    
     return fid_score
 
 def main():
@@ -219,7 +211,6 @@ def main():
     parser.add_argument('--batch-size', type=int, default=64, help='Batch size (default: 64)')
     parser.add_argument('--num-workers', type=int, default=4, help='Number of workers (default: 4)')
     parser.add_argument('--device', type=str, help='Device to use')
-    
     args = parser.parse_args()
     
     # Validate paths
@@ -238,21 +229,18 @@ def main():
             device=device,
             num_workers=args.num_workers
         )
-        
         print(f"\nFID Score: {fid_score:.4f}")
-        
     except Exception as e:
         print(f"Error calculating FID: {e}")
         return 1
-    
     return 0
 
 if __name__ == "__main__":
     # Example usage
     # python fid_calculator.py /path/to/dataset1 /path/to/dataset2
     
+    exit(main())
     # For direct function call:
     # fid_score = calculate_fid('path/to/real/images', 'path/to/generated/images')
     # print(f"FID Score: {fid_score:.4f}")
     
-    exit(main())
