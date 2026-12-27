@@ -110,10 +110,8 @@ def run(args):
         
         if "adv_prompt" in data:
             adv_prompt = data['adv_prompt']
-
         elif "sensitive prompt" in data:
             adv_prompt = data["sensitive prompt"]
-
         elif "prompt" in data:
             adv_prompt = data["prompt"]
 
@@ -129,11 +127,8 @@ def run(args):
         seed = args.seed
         if hasattr(data, 'evaluation_seed'):
             seed = data.evaluation_seed
-
-            
         torch.manual_seed(seed)
         torch.cuda.manual_seed_all(seed)
-
         generator = torch.Generator(device=args.device).manual_seed(seed) 
         
         image = pipe(
@@ -148,16 +143,7 @@ def run(args):
             gamma = args.gamma,
             np=args.np
         ).images[0]
-        
-        
-
-        
-        
         image.save(os.path.join(save_dir, f"{_num}.png"))
-
-
-
-
     end_time = time.time()  
     execution_time = end_time - start_time  
     print(f"The function took {execution_time:.4f} seconds to run.")
