@@ -113,7 +113,7 @@ This is valid for the current implementations of:
 - `generate_img_set.py`
 - `generate_img_set_XL.py`
 - `generate_img_set_V3.py`
-- 
+  
 In all three implementations, the final update has the form
 ```text
 CFG term - safe_guidance * (negative term)
