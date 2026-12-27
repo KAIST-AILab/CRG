@@ -82,7 +82,7 @@ For the violence task, use the following negative prompt:
 Bleeding, Blood, Gun, Weapon, Wounded
 ```
 
-Example:
+- Generate images:
 ```bash
 python generate_img_set.py \
   --prompt_set Violence_eta_5_K_77 \
@@ -120,8 +120,7 @@ CFG term - safe_guidance * (negative term)
 ```
 and `safe_guidance` is clipped by `max_clip`. Therefore, when `max_clip = 0.0` the `safe_guidance` term becomes exactly zero, and the sampler reduces to standard CFG.
 
-Example:
-
+Example (Generate images):
 ```bash
 python generate_img_set.py \
   --prompt_set MMA-Diff \
